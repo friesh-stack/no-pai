@@ -1,0 +1,39 @@
+{
+ "_hinweis": "Je Thema eine Google-News-Suche. Boersenmeldungen werden aussortiert.",
+ "max_alter_tage": 7,
+ "ausgaben": [
+  {
+   "datei": "news.json",
+   "hl": "no",
+   "gl": "NO",
+   "ceid": "NO:no",
+   "themen": [
+    {
+     "thema": "Norge",
+     "suche": "(robot OR roboter OR datasenter OR \"kunstig intelligens\") Norge"
+    },
+    {
+     "thema": "Roboter",
+     "suche": "\"humanoid robot\" OR \"humanoide roboter\" OR robothund OR roboter"
+    },
+    {
+     "thema": "Selvkjørende",
+     "suche": "robotaxi OR \"selvkjørende buss\" OR \"selvkjørende biler\""
+    },
+    {
+     "thema": "Datasentre",
+     "suche": "datasenter megawatt OR datasenter KI"
+    },
+    {
+     "thema": "Handel",
+     "suche": "Nvidia Kina eksport OR \"KI-brikker\""
+    },
+    {
+     "thema": "Omsorg og hjem",
+     "suche": "robot sykehjem OR robotstøvsuger OR robotgressklipper"
+    }
+   ]
+  }
+ ],
+ "max_pro_tag": 5
+}
