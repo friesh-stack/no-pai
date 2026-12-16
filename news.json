@@ -1,11 +1,25 @@
 {
- "aktualisiert": "2026-12-16T16:34:21.780618+00:00",
+ "aktualisiert": "2026-12-16T16:47:03.019653+00:00",
  "meldungen": [
+  {
+   "titel": "Arm hjelper Anthropic med å utvide Model Hardware Standard til flåter av enheter",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcWdVcnNJUkhQVVJVQVZQUTZPamNHWDJWbmVoWFIxVmVoOG0wZ29Zd2YtVE1hb3lZcTFLbno0aVBzM29vZWdmV2UzT0ZPNTVxa2k3eFo5Q0pnQXk3V05PQko5N2NublNLM0hTWnQ2MWpqOGlvZDg3dHVfUWhJVlFYcnBIUWRSTkhfOWgyTFNHY3oyUi13UDJr?oc=5",
+   "datum": "2026-12-16T16:14:04+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Datasentre kan havne bakerst i nettkøen og få egen effektavgift",
+   "quelle": "TechWatch",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zWUs2UHBDTGtkYVgxenNxS0JZRjRmTzFyMXRTeV9ZR0pfWnl0OE9aUlluZUpuSl9uYkYzbzdVV2tSVm5jME9OXzhHLXpUME8yN2Y3QjlPYkZHR3d6d1ViUw?oc=5",
+   "datum": "2026-12-16T13:12:53+00:00",
+   "thema": "Datasentre"
+  },
   {
    "titel": "Syntetiske menneskehjerner kan bli neste skritt for kunstig intelligens",
    "quelle": "Radio Haugaland",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjQxS3d6SWNDQ3F3VTgtM0w3Ml8wUFFFb1J0Q0I5ZlY4bVlPanRKQjR6R1pVLU9XRDdfbXRac2JvYXkzSFBXejJnLTdnU1I1UER4UlQ1aE5YN21nQktOaF93NVVTaG9JVmJyNVVXel9raE9YUkR1MWU2R1hmNUptS2k4Q3hjNzlLV0pRS1YxUnM3dEx3?oc=5",
-   "datum": "2026-12-16T12:11:15+00:00",
+   "datum": "2026-12-16T12:13:06+00:00",
    "thema": "Roboter"
   },
   {
@@ -23,10 +37,33 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Teslas Robotaxi-teller passerer 15 millioner estimerte autonome miles",
+   "quelle": "Tesla North",
+   "link": "https://teslanorth.com/2026/12/16/tesla-robotaxi-counter-15-million-estimated-miles/",
+   "datum": "2026-12-16T08:38:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla oppgir at telleren for Robotaxi har passert 15 millioner estimerte autonome miles 16. desember. Tallet var 15 001 642 på selskapets sikkerhetsside, opp fra 14 616 250 dagen før. Selskapet sier visningen anslår miles i flåtens nåværende tempo. Telleren omfatter Model Y og Cybercab, men viser ikke hvor mye hver modell bidrar. Sikkerhetstallene dekker en annen periode."
+  },
+  {
    "titel": "Skal forske på Russland under krigen - fra kunstig intelligens til nordlig sjørute",
    "quelle": "Norges forskningsråd",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaUQ0dmtXaUlqOWowdXNqVnN0V3JRMTQ5TERtRGJ1UmRYaWNGVWdFVzNWSEx6X3FYOGNEY2QtaHNGeDJOSXQyVUtPNjQtWFJQZTY1aGp5Q3ZBTWplWGtTYkpramlTNS1SVDBIZnE2d1JwUndfNU1TSEhzYXNLZUoySi1Tc1dsbnpWZEF0XzZXZmRnSTQ2SjdIYVp1YjFHZzhqNWJ3WUJ3?oc=5",
    "datum": "2026-12-16T08:36:25+00:00",
+   "thema": "Norge"
+  },
+  {
+   "titel": "Hvor mye av Teslas framtidige vekst er priset inn i aksjekursen?",
+   "quelle": "NextBigFuture",
+   "link": "https://www.nextbigfuture.com/2026/12/exactly-how-much-future-growth-is-priced-into-tesla.html",
+   "datum": "2026-12-16T08:25:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Artikkelen spør hvor mye framtidig vekst som er priset inn i Teslas aksjekurs, som var 350 dollar for en uke siden. Forfatteren anslår at kjernevirksomheten gir om lag 1,8 milliarder dollar i nettoinntekt per kvartal i tredje og fjerde kvartal 2026. Resten, om lag 1000 milliarder dollar, beskrives som opsjonsverdi for blant annet mer robotaxi og FSD-skalering."
+  },
+  {
+   "titel": "Over 30 land samlet bak norsk KI-utspill i FN: Krever mer testing og kontroll",
+   "quelle": "Radio Haugaland",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45OUlZUzlaVFBwOWpuemowR3BfeUR3ODh3M2xtMzB6UGRpNEhfczh4R3NvOWtqTW5IOGpIQklpS2RUSW1jRklvZWVxX1lyekFxV1JPXzVNWWUtX25YTDZ6dEl2X0Mzb2wtZXc?oc=5",
+   "datum": "2026-12-16T08:04:23+00:00",
    "thema": "Norge"
   },
   {
@@ -38,13 +75,6 @@
    "text": "California Department of Motor Vehicles (DMV) vurderer en søknad fra Tesla om tillatelse til å teste fullt selvkjørende biler på offentlige veier uten sikkerhetsfører. I dag kan Tesla bare teste med sikkerhetsfører om bord. DMV har ikke oppgitt når det tar stilling. Seks andre selskaper har allerede slik tillatelse. DMV krever vanligvis minst 50 000 overvåkede miles før godkjenning."
   },
   {
-   "titel": "Over 30 land samlet bak norsk KI-utspill i FN: Krever mer testing og kontroll",
-   "quelle": "Aftenposten",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1prVG1oR3hlRjJIWlEzVlpKYmM5a3pBbm1CN1FmaUFhbnZpaDExUXl2dnZ4WFoyT3lsaDN1cXJ2RzdtX2xlT0lBbTNVWGh6OHNoNDZSUnFGRTc3MDV5VnU1dmhnOWF5N3NGYk5ESHBTX3hpTjBnMnQwdnBmTjhsZXJuZTJlVWRSeDhQN2VLY3I2a2RGZEtudHJ3R2lxTUVxWFlwRE9WTUYtOHI2Q2EwNThoRkVuRlVXc0xj?oc=5",
-   "datum": "2026-12-16T07:13:12+00:00",
-   "thema": "Norge"
-  },
-  {
    "titel": "Svak oppgang i tidlig handel på Wall Street",
    "quelle": "Dagens Næringsliv",
    "link": "https://www.dn.no/utenriks/wall-street/usa/bors/svak-oppgang-i-tidlig-handel-pa-wall-street/2-1-2090056",
@@ -52,20 +82,12 @@
    "thema": "Handel"
   },
   {
-   "titel": "Teslas Assisted Driving godkjent i EU",
-   "quelle": "Mashable",
-   "link": "https://mashable.com/tech/tesla-assisted-driving-europe",
-   "datum": "2026-12-16T06:12:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla sier at systemet Assisted Driving er godkjent i EU, og at minst 15 av 27 medlemsland har stemt for. Systemet hette tidligere Full Self-Driving, men fikk nytt navn etter krav fra tyske myndigheter. Ifølge selskapet må føreren holde hendene på rattet over 130 km/h. Fartsmarginen over fartsgrensen er 10 prosent. Utrulling skal starte når EU-kommisjonen publiserer godkjenningen."
-  },
-  {
    "titel": "Meta sier at selskapet nådde målet for KI-datakapasitet før årets slutt",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/no/meta-says-it-met-its-ai-computing-capacity-goal-before-year-end/",
    "datum": "2026-12-16T05:46:00+00:00",
    "thema": "Datasentre",
-   "text": "Meta sier at selskapet nådde målet for datakapasitet i 2026 før årets slutt og allerede bygger ut kapasitet for 2027. Selskapet sier at en tidligere analyse hadde avdekket mulig mangel, og at en senere analyse nedjusterte den betydelig. Målet og den tilførte kapasiteten er ikke tallfestet. Prometheus i Ohio er ferdigstilt og brukes til å trene Muse-modeller."
+   "text": "Meta sier at selskapet nådde datakapasitetsmålet for 2026 før årets slutt og bygger allerede ut for 2027. Målet og den tilførte kapasiteten er ikke tallfestet. Prometheus i New Albany, Ohio, er ferdigstilt og er brukt til å trene Muse-modeller. Hyperion i Richland Parish, Louisiana, skal levere 5 gigawatt datakraft. Investeringen er oppgitt til mer enn 50 milliarder dollar."
   },
   {
    "titel": "Trump avviser globale KI-regler på G20-møte i Miami",
@@ -74,6 +96,27 @@
    "datum": "2026-12-16T04:38:00+00:00",
    "thema": "Handel",
    "text": "På G20-topmødet i Miami avviste Donald Trump globale regler for kunstig intelligens. Ifølge artikkelen inngår han en aftale med Xi Jinping om chips og utelukker ikke felles tiltak med Beijing. Den britiske premierminister Andy Burnham sa at enhver overtredelse straks må meldes, og at overvåkning og rettidige inngrep er viktig. Australias statsminister Anthony Albanese ønsket passende regler."
+  },
+  {
+   "titel": "På G20-topmødet i Miami afviser Trump globale regler om kunstig intelligens og åbner for samarbejde med Kina.",
+   "quelle": "lamilano.it",
+   "link": "https://lamilano.it/traduzioni/da/615902/pa-g20-topmodet-i-miami-afviser-trump-globale-regler-om-kunstig-intelligens-og-abner-for-samarbejde-med-kina/",
+   "datum": "2026-12-16T04:38:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "(+) – Norge har naturgitte forutsetninger for å huse store datasentre",
+   "quelle": "www.digi.no",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjBobW1WRDFUb29xYWNvTzVLZ3VfRUJXcjhxM0o5WjBiVWFGQmVGbERtQ3RlaGt6NTVyVHRYQVBGaXplMlFkeGRzVDU0aTJkQ0p0N2tIT2xZWEJIeXBTeTFWcVhwY0RyQ0M3eVhON3RMVlhXdnNId0NZRmh4WUgweEt5VkpSSlgwUk9Pc2RrYWV0cGpSNTlBODBRRVctazBzSVE?oc=5",
+   "datum": "2026-12-16T04:01:06+00:00",
+   "thema": "Norge"
+  },
+  {
+   "titel": "Hva er det kunstig intelligens, robotikk og hjemmebatterier som omformer energilandskapet?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGNDUklfdk1ocjBack93NXhmTTlXN3JEV2lHYjkzRlBwbHhZY2NEMXFmdnFpSGY4OG1pa20wZVA0eTZhWk5ocGR3UnBpN0NPTVVrMm5jMzUzZFNjNEx1QnJLS0tEQ0htbXRxZUtXOHVoT0RVdkdkOXgxc24wRHBZVlAyX0xTMUtiQlY1NWNOaENEVVpnV0NSRGxB?oc=5",
+   "datum": "2026-12-16T03:49:29+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Vertene sier EU-medlemsland har stemt for Tesla Assisted Driving",
@@ -92,12 +135,11 @@
    "text": "STMicroelectronics har lansert ST Lumiere, en plattform for optiske motorer i datasentre for skytjenester og kunstig intelligens. Ifølge selskapet dekker den halvlederteknologi, design, validering og produksjon for hyperskalere og leverandører av optiske moduler. Lanseringen bygger på en avtale med det franske fotonikkselskapet Almae Technologies, som bidrar med indiumfosfidlasere. ST hevder at porteføljen kan redusere antallet leverandører kundene må koordinere."
   },
   {
-   "titel": "Kinesiske militære miljøer bestiller fortsatt Nvidia-brikker",
-   "quelle": "tovima",
-   "link": "https://www.tovima.com/wsj/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/",
-   "datum": "2026-12-15T20:00:00+00:00",
-   "thema": "Roboter",
-   "text": "Forskning fra to amerikanske tenketanker viser at kinesiske militære miljøer bestiller Nvidia-brikker. Ordrene gjelder maskinvare til droner, store språkmodeller og kampsimuleringer. Kina ser på amerikanske brikker som en sikkerhetsrisiko, men militære aktører prøver å skaffe dem. USA krever lisens for eksport av avansert teknologi til det kinesiske militæret. Nvidia sier at det motsetter seg militær bruk av sine produkter."
+   "titel": "Milliardindustri la igjen 3616 kroner selskapsskatt i Norge – vil gi datasentre egen strømavgift",
+   "quelle": "NRK",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYW9oTjlOaUVFUUdFYTVsTjd1dHB4UHhEVUJZOEQ2VVp2aVQ2RXcxMUFCVkRSTUVKb1MyUnl5cmZlWTFfS1pVM0FBWmp6R0djeE5LVXg4TGh1TEtjMlU1UzJWb2tTVXpGUGtMWUczZ1JKck5OMGpKTU50S2g1VTFMaGFQUE5KajJMVFBVelUzZDUxc2VHM05jMmp0Wmw4WjYtR0FSWXA2TmUwYWZuQVc3OTFVZkhZaGVWR1dNd1VfUWFwdWRITFhfNnln?oc=5",
+   "datum": "2026-12-15T19:26:02+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Datasentre på Nordmøre – å tisse i buksa for å holde varmen",
@@ -116,12 +158,32 @@
    "text": "Xpeng Philippines har åpnet forhandleren Xpeng North EDSA i Quezon City, drevet av Xrun Motors. Den er en av de første fire forhandlerne som er planlagt i landet. Lokalet har utstilling, verksted med fire serviceplasser og en hurtiglader for elbiler. Gjestene kan se selskapets flygende bil og en humanoid robot. Åpningstid: 08.30 til 17.30 daglig."
   },
   {
-   "titel": "Musk støtter ideen om at Optimus-roboter rengjør Cybercabs",
-   "quelle": "Tesla North",
-   "link": "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs/",
-   "datum": "2026-12-15T16:00:00+00:00",
-   "thema": "Roboter",
-   "text": "Elon Musk svarte med emojien for 100 på et innlegg fra investoren Dave Lee. Lee spår at Optimus-roboter vil rengjøre Cybercabs ved Teslas private superladere innen utgangen av 2027. Tesla har ikke kunngjort noen utrulling. Tesla åpnet nylig to private superladesteder i Austin med 120 plasser til Robotaxi-flåten. Tidligere har selskapet vist en robotarm som rengjør en Robotaxi-kabin."
+   "titel": "[Video] AI-robot bistår i patruljering av strømnett i Hanoi",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHJpOFROdUVBT1ZweXNQYUpZLUpJZEVBaDZLZlJER010RTVrdEphd1pWOGJreVNBdTlCNFlteTU2bUNwdWExM1RtSlJ5NndJajRnYi1zcGo2b0Q2WDdkSGVLcEVGUHlFYnRvZjJIQkRlNk5xWWJ0Q0UwMC1EMzN3VA?oc=5",
+   "datum": "2026-12-15T17:12:22+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "AI overgår mennesker i trafikkvolum; nyhetskanaler søker måter å kreve gebyrer på.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZXpSRWd0dW81R3VxUWJ1czZYSzhCOXgtSEtuTzFWeExlSTZSMGVSTzRmOXVCRnBodWRPeEVrSXg2Y2NsajhtdzRqelE5NTBZcEdsTWRiODlKY1NiWDJTZXh4Q0RqOXYxYVVucnY4WEhDRUdnUEVSS0ppVDBMcjdlMkVGdnU4Zk1ZeUdKbXdXUnpFbXpL?oc=5",
+   "datum": "2026-12-15T15:53:31+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Estun og HKUST oppretter felleslaboratorium for industriell fysisk KI",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXpUQXFrNVZNdWJUUWQ5eUNxY0diakpmYmJyUVdLN29yNmw3T2h1dERmTURKS3VTQ3R4QldQNVRTVGxZZlI5VVRGQVNPaHVzazU2ZllXM05CajBjcVRfNUxMaUthcUFNZTFhRUw4Vk1WWTdRc1JXU3RzV3pDYUdFd0dCX2lZQ2I2UExVLVV1bUpxMmlK?oc=5",
+   "datum": "2026-12-15T15:40:04+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Dak Lak introduserer roboter i produksjonslinjer for tunnelstein.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcmxuTzdRMV84OHIyT3Ywa1gzaC1MdHJnbVBmMG03Tm1FLUt3b3NvWm9BS2xUSHBSQVlLRGo5T0pZdlV2WXg5Snd1eXkzNHBIdnZlV3gxX1Etc2tJNjFaMUxld0FNZHJ0X1diQ0k4Z1B3akNTakEwZS05cEdEM0s3Q0M5QkJ0UQ?oc=5",
+   "datum": "2026-12-15T15:33:36+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "(+) 110 millioner til forskning på datasenter-spillvarme",
@@ -129,6 +191,13 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa2c4NUN6UjgzZjhYLWRzUEd4STEzMUVYZTI0STM5RWh1eDhvRDFaVXByUThiMHB1ajJBT2dmeFdEdy1GYVlTQ1NhOEhtUGZIX1NVcmN1QnJYX01UZHNQVEdQd09ibWN4d1dXS1hhcmFNMU9GdDdxM05Td2pSazY5djhONmdjT0hGejA3WHdzSlE2WTJIQ1E?oc=5",
    "datum": "2026-12-15T15:22:11+00:00",
    "thema": "Datasentre"
+  },
+  {
+   "titel": "Manycore Tech gjør virkelige omgivelser om til treningsmiljøer for roboter",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZWdMcHRxVmE3T2tkdUJYcjhrcXJKWXFWVXVYdnRzRmt3SGJXbDBGNDVXNE91SnY0R0tJZUhMWTBNbkZFZmRzMDVnd2I2ZDlMeWNrT21sUjgtV0s3ZjJMVjI3WEZFYW9YZU5SVkU4LXM4VC02TXVTWHJnMEUzWGdRQkh4eW5mMHRMSGZ6MXVKZkFWbVU0UXZkcEpNWQ?oc=5",
+   "datum": "2026-12-15T14:19:03+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Vil utrede datasenter til nærmere ti milliarder kroner",
@@ -167,6 +236,27 @@
    "text": "Strømanalytiker Vegard Wiik Vollset i Rystad Energy sier at økningen i nettleien i hovedsak skyldes datasentre. RME sier at strømforbruket i datasenternæringen vokser raskest av alle næringer. Staten skal investere rundt 329 milliarder kroner i strømnettet frem til 2034. RME anslår at nettleien for 20 000 kilowattimer kan stige fra 7400 til 10 800 kroner mellom 2026 og 2034."
   },
   {
+   "titel": "(+) Skal forske på overskuddsvarme fra datasentre",
+   "quelle": "Computerworld",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXJEdUd1V1V2TFNUdnZocXVaT3YzT2YzTnBENG1MTFRzaEZvQ2wzQ29KdFVHRkdNLWllckhuM295a0RmMk9vWEJDLThnVjBHZzNJdUEyaHlDQy1IbDd1RG1lRjIzQ3dUOTFsb3dFblBKVWs3U2JVY21kbjlSdGlpMkQzamtYdUFaUk1VdXk1SmxDQVQxZk5uQzVJR1daYnVwcVRHNUU3TWhFZG4tQVFweUdR?oc=5",
+   "datum": "2026-12-15T11:26:29+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Rødt vil rydde opp i byggebransjen. Datasentre får skylda",
+   "quelle": "Frifagbevegelse",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV3EtRmVWWW8zbDUwTzM2bm5CbUVhcVlNcjdNUVpmQkR5X2xwTmJMaG00MXdHU2RlSzN3NUUyTVRYQlgyQzc5dUtYRmxkTE1laloxaEhFMC1JLVMtak5aOFE3XzZyNThMQi1EYjcxMm9TT0d5TElCd3hsQ2hPb3h5enl4eWZEcl9LdG9fMzlQY25qc285c29hRDNvcVJteVdJNkpTNDBlUWxvY1R6ODhJZkl5YWVPQ1JEUVJKbU80QlRoQQ?oc=5",
+   "datum": "2026-12-15T11:04:42+00:00",
+   "thema": "Norge"
+  },
+  {
+   "titel": "110 millioner til forskning på datasenter: - Skal bidra til at gode ideer blir til løsninger som raskere kan tas i bruk",
+   "quelle": "Telemarksavisa",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWTRyUU9oTjZheXUxazJaa205WEo2a2Z2V3dyd0Y5RnZJbUxuSTctQ01PN1NXTnl0bGk5bmNFc2VHOUFyTXpaQTFhdUEtOWZfOUN4Q29NQXJyLUgwLWRpZENZQWpkMEZ2X2tSWGk2YkxRQUZQRkdTNVZORThtMk5xQXBNb1o2dkxSZ0pCcXBYTHJJVFNU?oc=5",
+   "datum": "2026-12-15T10:32:30+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Musk sier bileierskap blir valgfritt med billigere Robotaxi-flåte",
    "quelle": "TESLARATI",
    "link": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
@@ -175,12 +265,19 @@
    "text": "Elon Musk sier at det å eie bil blir et valg, og at Robotaxi-tjenesten blir billig. Han skrev på X at Cybercab eller en Model Y Robotaxi vil være rimelig og praktisk. Ifølge et innlegg han delte kostet en tur med Cybercab 13 dollar, mot 42 dollar med Uber i prisøkning. Tesla stanser Cybertruck-produksjonen for å bygge flere Cybercabs."
   },
   {
-   "titel": "IShowSpeed tapte høyde-konkurranse mot humanoid robot i Shenzhen",
-   "quelle": "EarlyGame",
-   "link": "https://earlygame.com/news/influencers/a-robot-beat-ishowspeed-at-the-high-jump-and-he-asked-it-to-go-again",
-   "datum": "2026-12-15T08:00:00+00:00",
-   "thema": "Roboter",
-   "text": "Strømmeren IShowSpeed tapte en høydekonkurranse mot den humanoide roboten Tiangong Ultra under en direktesending i Shenzhen 10. desember. Han ba deretter om et nytt forsøk. Roboten er bygget av Beijing Humanoid Robot Innovation Center og satte i august et merke på 2,88 meter i World Humanoid Robot Games. Videoen av hoppet har fått over 11 millioner visninger på YouTube."
+   "titel": "Musk sier bileierskap snart blir valgfritt",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-vehicle-ownership-optional-elon-musk/",
+   "datum": "2026-12-15T08:43:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Elon Musk hevder at det snart blir valgfritt å eie bil, fordi Teslas robotaxi-flåte blir billigere. Han skrev på X at bruk av Cybercab eller en Model Y-robotaxi vil være praktisk og mye billigere enn å eie. Artikkelen viser også at private Cybercab-kjøpere trenger skriftlig tillatelse for å bruke bilen i Teslas robotaxi-nettverk."
+  },
+  {
+   "titel": "KI og firedagersuke: Slik jobber Sanna Regnskap",
+   "quelle": "Regnskap Norge",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEF3QWRHcHk4VmJlUmt2d0dRdE83amVZekQwYV9UR1lxQlRPUU5SYms2TlRMTFlYVUx4YnVQb1V4QWl2bGcyRFZBVWZId0pfSU1KdUNuLTU1RFVaNWk2MmtJemJGeUZ3X3pGSVUtWkNjNUN5OTN1MGJnbVdkNjJTQ1hwR3p5cWVjQktXa0lRbmRSR1VWMkZqWTVtd0RtaU9CYmwtOUpMdU14dw?oc=5",
+   "datum": "2026-12-15T08:42:39+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Nvidia stanser Kina-leveranser av KI-brikker, ifølge kilder",
@@ -197,12 +294,19 @@
    "thema": "Handel"
   },
   {
-   "titel": "Tesla får EU-godkjenning for assistert kjøresystem",
+   "titel": "Tesla får EU-godkjenning for Assisted Driving-systemet",
    "quelle": "TESLARATI",
    "link": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
    "datum": "2026-12-15T07:07:00+00:00",
    "thema": "Selvkjørende",
-   "text": "Tesla sier at systemet Tesla Assisted Driving (TAD) har fått godkjenning i hele EU. Tesla og en talsperson for EU-kommisjonen har kunngjort godkjenningen, men utrulling venter på publisering. Tesla oppgir at TAD har kjørt over 226 millioner kilometer med ti kollisjoner, noe selskapet mener er 4,8 ganger lavere enn for manuelt kjørte biler. EU har ennå ikke publisert dokumentene."
+   "text": "Tesla har fått EU-godkjenning for Tesla Assisted Driving (TAD), ifølge Tesla og en talsperson for EU-kommisjonen. Artikkelen sier at dokumentene ikke er publisert, og at utrulling i resten av EU starter når kommisjonen gjør det. Ifølge Tesla har TAD kjørt over 226 millioner kilometer med 10 kollisjoner. Godkjenningen kan åpne for flere store markeder som Tyskland, Frankrike og Spania."
+  },
+  {
+   "titel": "Profilintervju: Datasenter-general Reynir Jóhannesson er \"Kongen av køen\"",
+   "quelle": "Europower",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZOXpqZURFYXZIZXI4QVJxTDh6cW5jRk9TWDNOSHF2MjNYVkxYd0I4NjdMU1VrLUkycFJqWG83RldKU2hYNE1jOFVCbm5KY3doWVg2UF9HTWNPUmQ1Ynd2cV9fVzNDcVVOQVhqTHFsNA?oc=5",
+   "datum": "2026-12-15T04:04:25+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Oracle løftes på tallslipp – bedre enn ventet KI-vekst",
@@ -262,13 +366,6 @@
    "thema": "Norge"
   },
   {
-   "titel": "Kinesiske robotselskaper viser frem en rekke nye teknologier på CES 2027.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1g4clVuckpKVGtobG9GdjVINnlYdTRpWmlNMm1nSFJSb1VyM2R0RjljV3ZuM2FwS0dKbWFHdjFRVTc4Q1lIdzFEa3J6cVQzZUxLMzI1RkJjeTRScW53TEpzUGFRMTVPWVJ4NzRiZjRPQktQcHNEVXZEVTNjS0VwaGlsZE5MSEV5cUU1VkpzOG15djJYZmJpS0FR?oc=5",
-   "datum": "2026-12-14T17:35:15+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Juleferien 2026 på Exploradôme: molekylær gastronomi, roboter og dinosaurer i Vitry-sur-Seine",
    "quelle": "Sortir à Paris",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVVkzbFg2bnVROUVMaTZ5UklkLXFrRzhMb1l2LVp6aG9SYTFjN01lc3U0T08xTUp6a0ZxX0xNaXJDZm5OS3h6ZTZ4UVNDMkhBeUw4V0ZVQ0tUZU5jY3drbGd1dFd6TWF1eWVtMmdkSTEzVV80eDhUeGxiWWxPQWtBeVFXZ29icndTTFNzYUVzUU11cWg2cmhjR0pweTVXR2lxYy00Wjl4c19YUmVWd25KWWxQUlgwWDROcEt2UkpBYzJaZGxzMkVaLTRtOFRoN3FFRG5ZaURuU3JTYmswQmpJbm9fX05DVEZK?oc=5",
@@ -276,11 +373,11 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Roboter laget av kjeks kan bevege seg på egenhånd uten batterier.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOXpoRHFwV19ZRWNYX2lhVXJ6Qm1HYV9sdndIWnlLUF9qb25BUC1Gc0JBbURCWHBlNllEbG44RnhnS2hUR2FlYmx6UTBZSXVzWE9jdU5hRWVWX3dXVUFUcjZFRkhqdGxVbE10MXZ6TUJIS1lkRmRSclhZNy1lN1k3RW1RNFl5Z2dxeTZyODg3aWNaVDdi?oc=5",
-   "datum": "2026-12-14T16:47:24+00:00",
-   "thema": "Roboter"
+   "titel": "Nesten fire av ti sier de blir mer mentalt slitne av å jobbe med KI",
+   "quelle": "Tekna",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82azIwZUdFOUNmZjBaTDVka1B2Q1B4UjE0RmxfdFVtYmVfNGQ2S1ZEYXNrNmFrMHVQY09qNTRjWnVjYTk3b3lraGFoSm1UX3Y2YnFv?oc=5",
+   "datum": "2026-12-14T14:21:41+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Ny datasenter-aktør får nei fra kommunen",
@@ -301,6 +398,27 @@
    "quelle": "Agderposten",
    "link": "https://www.agderposten.no/naeringsliv/n/KLp3Xe/nytt-avslag-faar-ikke-snike-i-koeen",
    "datum": "2026-12-14T09:11:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Topp 6 roboter og programvare for binære opsjoner for automatisert handel",
+   "quelle": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckhUUjl1cXRmSHlYLXI4MXBsb18xdEdmVG5qNkpiV1NLYnAwdHNMNGxSU3NGcU5iWjZRQzJ2VTZNMDFETGwtbWR2Y2tWRzNfdV9mVlNzQ1BUcG9JejR1em5HaWgzVnZ6YWtlX3FEYmZCSlU0TEhMNk5XLUV4ME84SGw3a3NuSXFVbzZuQV9NaVRWUFZIWnRBbE50QVZucGxGbi05eA?oc=5",
+   "datum": "2026-12-14T08:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "SERES lanserer AIROB for å overføre kjøretøyteknikk til fysisk KI",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2hLU1pLNnh6RmNiV1MzSmg0RmhNZUVNZUdIaEdKR2F2Wi1jQVpWQXd3WERjbkhqSk5JYkNjdFJEVkxnN2lfNXVCYXNTMm9UbTZwd3lSRHJhZTVuTnlFdjdyWkwwVkcxRmNxck9PcTZ1eE03eFFBYnEzbGlFWW5IaEhiczV1RHhLVnRkY21kZTBvSmxWb0hV?oc=5",
+   "datum": "2026-12-14T07:45:02+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Upcloud investerer en halv milliard i svenske datasentre",
+   "quelle": "TechWatch",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNMFdlVktyVXJkSXNHWGdNYmpSVENEcFhWNGQxZVJMbGZUajlyX2lBQklybU1HS0F3Z1BjeVdEN2NTU2QzVjEwZ0VKNUZyLUNPdWdvQWZTV3Q5eHlpNEVuZnBHMlJPN3p4?oc=5",
+   "datum": "2026-12-14T07:39:41+00:00",
    "thema": "Datasentre"
   },
   {
@@ -354,6 +472,14 @@
    "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, sier at utbredt bruk av robotsystemer blir neste fase av krigen. Han mener fremtiden ligger i spesialiserte militære systemer, ikke humanoide roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert personelltapene med en tredjedel. Han oppfordrer vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å investere mer i forsvarssektoren."
   },
   {
+   "titel": "Tidligere ukrainsk forsvarsminister spår ny krigføring med robotsystemer",
+   "quelle": "Voennoe Delo",
+   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
+   "datum": "2026-12-13T10:01:00+00:00",
+   "thema": "Roboter",
+   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, sier til Politico at utbredt bruk av robotsystemer blir neste fase i krigen. Han mener framtiden ligger i spesialiserte systemer, ikke humanoide roboter. Ifølge ham har ubemannede logistikkplattformer redusert tap av personell med en tredjedel. Han oppfordrer vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å delta mer i militær innovasjon."
+  },
+  {
    "titel": "FN-eksperter advarer: Kunstig intelligens kan forsterke rasisme ved grensene",
    "quelle": "Utrop",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ZTGR1cEVGakxpdDZDY1pvak9mYmNEdGNxVUw1SmUySWFsYkpVZ0t3UF9NVndXU1o4SEtTNWpnT0s3QQ?oc=5",
@@ -382,6 +508,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "LG Displays Real Face gir humanoide roboter programvarestyrte ansiktsuttrykk",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTNkaWVsaWduS1VjaUtPcTk2LUgwZUxpZHE1cE5sbGNMQ0o4SmNhYkpNa1l2Wk40eFRuRTZGNTNQLXd2eEFKLXpYY0lCa24yNDRRUVMyd1BuWWtjLTQzUlNIeUM4d3JhNGdKcmhMQmxfalNPRTg2Rk9LVEFndm5ub25Ya1JIRFYzWW03cy1mc0U5ankzbWhJ?oc=5",
+   "datum": "2026-12-13T02:27:04+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "– Stans nye store datasenter",
    "quelle": "Møre",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wSTZJX0tJUEJRalBvOFBuMW4zNjJtMXg2VDB4RmhPZEhkbHhJeDFUYVRqbThnNUFFcFhRLTRjSTVvekNPR2hxendUQWpjR3FoNjdqSFdlZUhCVkVBWGNn?oc=5",
@@ -400,6 +533,13 @@
    "quelle": "Nettavisen",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQkFONHBDdGg3Y0pBSGhHRXFmb0JrdDc4WEtEUWVBTVJMaXpoVXhZOE5BRFMtc2M1ZlV4NFBRaGFqbkdLR2FGUkFXS0VzSHNnZWh5Z2p0Qk1mUjZrY2RXR2lNMllqNHdTWmxiOERpeUd4QmRPSU9ka0JEZTQ2MWVhMEY4QzBIXzBVTE1XUUVBZjlWeGFkbkE?oc=5",
    "datum": "2026-12-12T12:56:19+00:00",
+   "thema": "Norge"
+  },
+  {
+   "titel": "Datasentre: Stortinget med lang kravliste til regjeringen",
+   "quelle": "Rana No",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWhsUDl5RzM0cnZKcnMzLXR2X0plelpUWF9CSXRaMmRKZjVEclg1TTN6ZVp2TmpyNHNPRDNzQ3pIbUc4cUdYNE5zZ3pLaFhFaEI1aU0wb09RcTVEMjN6dUpBWmV1RldoUFE4RkdKN1BLWGJCaVZ2XzBRWHBLTFZIY1dVbkFhamphTDBMWFdLTWZjaWRXTHh4MQ?oc=5",
+   "datum": "2026-12-12T11:12:57+00:00",
    "thema": "Norge"
   },
   {
@@ -425,9 +565,24 @@
    "text": "Roborock Saros 20 Neo har samme sugeevne og chassis som Saros 20, men har et lidar-tårn som kan senkes ned i robotten. Ifølge anmelderen kommer den inn under kjøkkenskap med lave sokler, samt under sofaer og senger. Oppsettet skjer i Roborock-appen. Dokken tømmer støvbeholderen og vasker vaskeputene. Den har også automatisk såpedosering, som forgjengeren Qrevo 2 Pro manglet."
   },
   {
+   "titel": "Roborock Saros 20 Neo testes: lidar-tårn senkes for å komme under lave møbler",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-12T08:47:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Roborock Saros 20 Neo har samme sugeevne og klatrechassis som topmodellen Saros 20, men et lidar-tårn som kan senkes ned i robotten. Tårnet senkes under lave møbler, og robotten kommer under kjøkkenskap med lave sokler og gjør rent der. Ifølge Roborock vaskes moppene med vann på opptil 100 grader og tørkes med varm luft. Dokken doserer rengjøringsmiddel automatisk."
+  },
+  {
    "titel": "Fra algoritme til anvendelse (siste del): Fremtiden for humanoide roboter",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGpxQUNSUjBBa3Y1RExhbmp1WjB2ekhfREMwUzZXT3JFVjZka0N4bDRMM3luM2JVLUlVUTFmajQ5c1ZVZDlqZ1JLNHQ5RldEeWZLMWE1Yktob1ozTnNORWs2RDYycDlTaFVweUVlYVVSOWV4N01LaHdLdC1veFZEMS1IQTlpWkxGRC1OUndnaGtGNlNYRFE?oc=5",
+   "datum": "2026-12-12T08:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Roboter spiller sjakk med folk i gågaten rundt Hoan Kiem-sjøen.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3E2MmJ6X096WmJ5ODhzUzZTUGRHcURUZktQSklMMm5CcV9CcU9ZX3VVc3JUSnNQTENBSWUtUEZvQ05QbFlrb1FkSFNTQS1hMXFVMkstamxqVGhoUzlfeWplMjV1eHplNDhIS2NkM21lRGFwYjNRbnlUVXcwcW9SalphdmxrQ0k?oc=5",
    "datum": "2026-12-12T08:00:00+00:00",
    "thema": "Roboter"
   },
@@ -495,12 +650,33 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Datasenterstriden på Tau havner hos Statsforvalteren",
+   "quelle": "Stavanger Aftenblad",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS1BadThwQU9nV2RXdWNWd0xoNGhpWnIySmt1b1A5QTlsa3FfQmdydENVbS1WR0pBd3V1bmZwa0U4c1Bhc0tNYU1WeENCQWo3cS1OVWZZdEgtNmFGWXZTZk91SUVSeVN1UFl4QzlyeDZwUU41QVZkQ044U3QwbzdPNkVDSDFiVnQyLVFzRlpqUjRhY3NYSlRncFlCWmE?oc=5",
+   "datum": "2026-12-11T10:45:24+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Selskap med støtte fra Eric Trump vurderer å sende humanoide roboter til Gaza",
    "quelle": "Yahoo",
    "link": "https://www.yahoo.com/news/world/articles/potential-deployment-humanoid-robots-gaza-174718991.html",
    "datum": "2026-12-11T09:47:00+00:00",
    "thema": "Roboter",
    "text": "Det amerikanske robotselskapet Foundation Future Industries, som har støtte fra Eric Trump, sier at det er i samtaler om å levere opptil 1 000 humanoide roboter til den israelske hæren. Selskapets administrerende direktør Sankaet Pathak har sagt at det bare er tidlige samtaler. Eksperter tviler på om robotene kan fungere i Gazas tunneler og reiser etiske spørsmål."
+  },
+  {
+   "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUUhwOUxDeDZ3WGtIMVhTOTkxWWk3ckE5b2NBRHZmSXFZWEhOSjEtR1RQZ0dZTDZONVRJQkhjdjhPanpkS1FDcERybzU0S0dDVldIV0hlLV9vZ000VzlRWXBuckpGUGFpeEhTM09nbDRnbk5Y?oc=5",
+   "datum": "2026-12-11T08:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "(+) Norske ledere bekymrer seg lite for ansattes bruk av KI",
+   "quelle": "Computerworld",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc0p6b1J5emNJSXFOSkhVazlabk9iSi1SOTB3dnhxX0ZYTXpXY0tYbmtncEJOYm5pUjNTNnlsOUhhaWFMbEN2RjROM0twcWdyVGM5Y2pMaXd3THNpa19Ra0s3YXFOVWFCNGJCbGl2eEVMUnp5SWZCMUsySHBOdmVOb3NiMDhKeC05UFFmcXRPUXV5MVdsbjhWUWpFeWVoVC11eU03WGJHS0EzZ2FDVWRveFZKbDY0Nm1jSnVLRw?oc=5",
+   "datum": "2026-12-11T05:00:00+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Trenger Norge egentlig 5000 MW til kunstig intelligens?",
@@ -511,11 +687,19 @@
    "text": "Artikkelen er en meningsytring som stiller spørsmål ved om Norge trenger så mye kraft til kunstig intelligens. Forfatteren anslår at en vanlig tekstforespørsel bruker rundt 0,3 wattimer. Ifølge Statnett er 800 MW datasenterkapasitet tilknyttet, 4200 MW er reservert og 9100 MW står i kø. Forfatteren regner med at 5,6 millioner storbrukere med 0,5 kWh daglig gir 167 MW nettkapasitet."
   },
   {
-   "titel": "Spar på dyre AI-tokens med din egen pc",
+   "titel": "Grafikkort med 32 GB skal gi lokal AI uten betaling pr. token",
    "quelle": "inputmag",
    "link": "https://www.inputmag.dk/spar-paa-dyre-ai-tokens-med-din-egen-pc/",
    "datum": "2026-12-11T04:10:00+00:00",
-   "thema": "Omsorg og hjem"
+   "thema": "Omsorg og hjem",
+   "text": "Artikkelen presenterer GIGABYTE Radeon AI PRO R9700 AI TOP 32G, et grafikkort med 32 GB hukommelse til lokal AI. Ifølge artikkelen kan brukere oppsummere dokumenter, lage bilder og sortere feriebilder uten å betale for hver token. Kortet bygger på AMDs R9700-brikke. Teksten nevner også et bundkort og en AMD Ryzen-prosessor som del av en egen AI-pc."
+  },
+  {
+   "titel": "KI på norsk: Dette kan vi lære av USA",
+   "quelle": "Gemini.no",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtTXBTVVA5R191M0FkeTYtU2pFTXRBbm1pQ0NkbUZOQmc2Smx6Q2tlY3ZUMXg4WlZpd0pXbGkxUXF0d1htVXZYeUtzMmFPbHloODYwcmE4cmJUUklWMmhqRGtYQ2VyMU53ZThQRkdTRzZ2UQ?oc=5",
+   "datum": "2026-12-11T03:01:11+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Debatt, Datasenter | Tech-selskapene må følge norsk lov",
@@ -532,11 +716,25 @@
    "thema": "Handel"
   },
   {
+   "titel": "AI-forsker Inga Strümke advarer mot Meta Muse",
+   "quelle": "Tek.no",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHpmSEZoQkxaWlZlaFZNMzBZRElJTTlqZUxONGstemVDRkZteWZRbkgyMV9wRVZzODJlZkFKcjhzREJYd3E1VUxZZkNTb2p0LXVqcXVQc2NHaWxPRTNtN0g0aFhwRHY3cUtLY2J4LVhwYUJYQ1E4dTQ3S2JsY1lmYTllVzNManp2T2tNek0ybVJRckNmc1A4QQ?oc=5",
+   "datum": "2026-12-10T16:34:36+00:00",
+   "thema": "Norge"
+  },
+  {
    "titel": "Trosset kommunedirektøren – går videre med datasenter",
    "quelle": "rbnett.no",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbHVkX0Rqa29CaWNGSGw4enRFU0pNa1lMUnJPU2dWc2RjSkhrNHQ4Y09WOGJrNFNCVmVadnJoMG83YXNtZS1uenBfUjlDNjdOci1YMFFsay1DUFZYbVl0ejNnUDEtWjY5azk5OGx1ODlPUWRaNHhXMF8ydG5XeXl1dkw0NmRCT1ZSZE5OSG5OUTI2MjhIR2RqYTdTMFFjVGM?oc=5",
    "datum": "2026-12-10T15:47:42+00:00",
    "thema": "Datasentre"
+  },
+  {
+   "titel": "Norske bedrifter må få KI-reglene samtidig med EU",
+   "quelle": "TEK Norge",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbk1FRGMyenhZZUdDTkpWSUdJQkYtamg0Rzh0VmhIR1FMd0NmekVDR1BSRU1DYjhSS2w0UDlSMXRYWTlkdDE4ZmpHb29mR2FWeVc1Z3VXOTlOUTVuWWZxblRsWFBVM1QxTnViUEctWkJUeURLSm9hRW9rcTJsUHB1cEJ0WnZidw?oc=5",
+   "datum": "2026-12-10T15:46:45+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Kina viser frem Terminator-lignende robotsoldater",
@@ -567,6 +765,48 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Slik bruker de AI: –⁠ Sparer meg 7–10 timer i uken",
+   "quelle": "E24",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGJtYTJzOHk1Z3V3X3AtT3JGSmg5YlFQbXRrWG1udERnSmUwQXpLRUUzb0JNNFhhT1VCS1ZPZUU0eHdYZXdzdVdKcC1leE1qNkNNZW5IZ2VQbGdsazlyX1JCdENKOFNVQmhJTDZpejBKOFd3SHRSbEF3S0dUcjB2eklfTzFRQVJIMUtWWk1WbHQ0eUk?oc=5",
+   "datum": "2026-12-10T13:24:38+00:00",
+   "thema": "Norge"
+  },
+  {
+   "titel": "XPENG lanserer nytt luksus-flaggskip: G9L setter fysisk KI i førersetet",
+   "quelle": "NTB Kommunikasjon",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdVF6QjNyU1c5S21DelJfOVlFRVRtZHRlSjQ0WXlLM2dHWUJPZ0ZhYnNoaWY3REo1NFBCUjJvU1BSNl9Vd2J0THJaRS1HVlo5cEtNME9KdldDZUdPcjNjNk9pVmF3bjVhbmd5Z3ZIbFFrZTkyYzdTalJmMzgxOTg0MVlmRWVTbzVyb2NsVmlKdFVFeHFYbW4wcjc3SXN0YWE1anZaMUw4T20wV1lRYzh4blIyZGFENkd3UmpiZDB3d2NEVDRhYVg3Ny1xamNDN0N4dUczM2VFRHJyclltdzlCZGd4NXVFdw?oc=5",
+   "datum": "2026-12-10T11:27:21+00:00",
+   "thema": "Norge"
+  },
+  {
+   "titel": "Hvorfor pauser Nvidia-støttede Nscale byggingen av sitt Anthropic-datasenter?",
+   "quelle": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmlzWkpZQjB0SVZmRFdTU2Z1X2d6MUg1NTMtMllmcEtLWmdzYmI1TUJIR2RFelYzNkNzVTRIRDFKTTFVcl9aN1BVZTZpQ0xHRVl2bllpRkZISGVWM0ZIWWdGS1ViU0NBWG5WZnYzakphbVRwcHFoUmhXYzJQSDNfMDZtRFhlQzR5c2Q2LW5GcFg3X0plWUw4ZXZwRW16SmRWV1JjSDNnYTVVNmllSVdzRjdoc3lndmx5dUE?oc=5",
+   "datum": "2026-12-10T10:20:54+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "(+) Nscale stanser arbeid på datasenter etter manglende finansiering",
+   "quelle": "digi.no",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUNOTWUyZEVKWi13b2hfX1lzTkNycUJ0eUFkUnlBZktwQ09JbWNuZXh1VW1Ib29ORXNCZ3M5djBSSHYzbkNhUjdDRDZQMkRQZVIwbWZvcTNSaWhBM3RaalljZ2hEeGQ1Ty1NRGttTVZ2YkhJRFg4SkNvdWJ3ZU5LRFJUN3ZMQUZyLUhTQ3ZDcEZCM0E5TWloWVFnT0RUTUItVXloTGl3?oc=5",
+   "datum": "2026-12-10T09:57:02+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Nvidia kutter lønnen til administrerende direktør Jensen Huang til 1 dollar og står overfor flere etterforskninger.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVm1uTWthQkJpV0NiM2FRUDl6SmdpUklrVnNjdGdSdlhlZGktVHNyaDZfWGwzRENFcDY4T0o2bkVDQXFKVUVvc1FKdXg0dVBzSW5MQlBFeWdHVTZmQTN2RXpwWjRKWTFKMGRTZ1FpNERRTGJRTjI4QkRkSlA0bmNNcDBpMERBZ3ZVVl9FVUNFczhsYzhnZDRDTHhZSTdvWERJUWc?oc=5",
+   "datum": "2026-12-10T08:00:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Kinesiske selskaper vil leie Nvidia-brikker i USA",
+   "quelle": "Geopolitika.no",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5seXJnZ1F1cklLSTR1S0xYLThYZ09LZllBTHBxUzI4VERjLVlZRUxWeWszbTluLV9uR3I1aElHbURhTUZzaGJhR2xMM050QnJhd2RIUXFFdnJ4NnVHTTRTak81QmJGRXBNems3QUhlV1BDNW9OaHhoTGx1eXgxZw?oc=5",
+   "datum": "2026-12-10T04:35:28+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Nscale stanser arbeid på gigantisk datasenter i USA",
    "quelle": "E24",
    "link": "https://e24.no/boers-og-finans/i/yzRA42/nscale-stanser-arbeid-paa-gigantisk-datasenter-i-usa",
@@ -579,8 +819,7 @@
    "quelle": "Tek.no",
    "link": "https://www.tek.no/nyheter/nyhet/i/1vBlwX/meta-slipper-ai-agenten-muse-i-norge",
    "datum": "2026-12-09T23:58:00+00:00",
-   "thema": "Norge",
-   "text": "Metas AI-agent Muse er nå tilgjengelig for personer over 18 år i Norge, ifølge selskapet. Agenten kan planlegge og utføre oppgaver på tvers av apper og kobles til Instagram, e-post, kalender og betalingstjenester. Brukeren må godkjenne før agenten sender e-post eller gjennomfører et kjøp. Meta hevder at agenten ikke skal ha innsyn i passord eller kortopplysninger."
+   "thema": "Norge"
   },
   {
    "titel": "Hawley foreslår betinget pause på ett år i prosjekter for AI-datasentre",
@@ -615,13 +854,6 @@
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFRwQTdTNE50R0tuN21UNlhYWWFrTFVPWGV5ZWpESEdqRFQ0MXcwazlDRVJGeE1TWFp4YzNsVDM5VzBnbzVNeFJRZkpEUGYxYTBzZGIzVEdFQVR3QkNvSzJHTnBBMFJZZ0tBUWk1QTFLemxELWNPYTRUdE1WMVdxTmc3TzRLZDRvRHF4LWxoUFdnVzdNUGVj?oc=5",
    "datum": "2026-12-09T17:39:03+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Mener super inteligense roboter vil redde verdensøkonomien",
-   "quelle": "VGTV",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JcUZaS0V4OTNoSTI3Q2lWUlBjTXllVFduQVZtOUw3WmUyS285amhjSVFHV2oyUVVpWVRla2NmS3ZISTByRmo3bzd3anpLZkhoa1ZkeENiemJueWdOeDJUZE1CR2pBa2FZM29ic1Bzb2ZUUEtMd1YzRWdDRDA?oc=5",
-   "datum": "2026-12-09T16:46:49+00:00",
    "thema": "Roboter"
   }
  ]
