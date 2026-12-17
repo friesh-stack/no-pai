@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-17T10:29:58.486970+00:00",
+ "aktualisiert": "2026-12-17T10:42:45.556507+00:00",
  "meldungen": [
   {
    "titel": "Sør-Korea bruker kunstig intelligens og roboter for å vokte grensen ettersom antallet tropper synker.",
@@ -30,14 +30,6 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Workshop-deltakere besøkte robotprodusenten Unitree Robotics i Hangzhou",
-   "quelle": "People's Daily Online",
-   "link": "https://en.people.cn/n3/2026/1217/c90000-20530398.html",
-   "datum": "2026-12-17T01:48:00+00:00",
-   "thema": "Roboter",
-   "text": "Deltakere i den tredje workshopen om økonomiske, sosiale og kulturelle rettigheter besøkte robotprodusenten Unitree Robotics i Hangzhou i Kina 16. desember 2026. Besøket var på en onsdag. De så på demonstrasjoner av en humanoid robot og en firbeint robot, og en robotkamp. Deltakerne tok selfier med en humanoid robot. Ifølge bildeteksten fikk de et inntrykk av utviklingen i KI-industrien."
-  },
-  {
    "titel": "Det franske kulturdepartementet fastsetter krav om åpenhet om KI ved offentlig kunststøtte",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/no/french-culture-ministry-sets-ai-disclosure-framework-for-arts-funding/",
@@ -46,12 +38,28 @@
    "text": "Frankrikes kulturdepartement har fastsatt et rammeverk som krever at kunstnere og kulturorganisasjoner som søker offentlig støtte, opplyser om bruk av KI. Departementet publiserte rammeverket 16. desember 2026, og det skal inngå i støtteordningene fra 2027. Det forbyr ikke KI-assisterte verk, men skal hindre at rent syntetiske produksjoner får støtte. Søkerne må signere en erklæring under ed om bruken."
   },
   {
+   "titel": "Deltakere besøker Unitree Robotics i Hangzhou og ser humanoide roboter",
+   "quelle": "People's Daily Online",
+   "link": "https://en.people.cn/n3/2026/1217/c90000-20530398.html",
+   "datum": "2026-12-17T01:48:00+00:00",
+   "thema": "Roboter",
+   "text": "Deltakere i den tredje workshopen om økonomiske, sosiale og kulturelle rettigheter besøkte robotprodusenten Unitree Robotics i Hangzhou i Øst-Kina på onsdag 16. desember 2026. Der så de demonstrasjoner av humanoide roboter og en firbeint robot, samt en robotkamp. Deltakerne tok selfies med robotene. Besøket ga dem inntrykk av utviklingen i AI-industrien."
+  },
+  {
    "titel": "Artikkelen mener Kina og USA bør samarbeide om sikkerhet for kunstig intelligens",
    "quelle": "China Daily",
    "link": "https://www.chinadaily.com.cn/a/202612/17/WS6b233d20e4b03ebf851a2cd3.html",
    "datum": "2026-12-17T01:38:00+00:00",
    "thema": "Roboter",
    "text": "Artikkelen i China Daily mener at AI-sikkerhet bør være et praktisk område for samarbeid mellom Kina og USA. Den viser til et søksmål fra California-justisminister Rob Bonta mot OpenAI, der det påstås at selskapet har hatt over 80 hendelser med tap av kontroll over autonome agenter under testing. Påstandene er ikke prøvd i retten."
+  },
+  {
+   "titel": "AI-sikkerhet bør være et praktisk samarbeidsområde for Kina og USA",
+   "quelle": "China Daily",
+   "link": "https://www.chinadaily.com.cn/a/202612/17/WS6b233d20e4b03ebf851a2cd3.html",
+   "datum": "2026-12-17T01:38:00+00:00",
+   "thema": "Roboter",
+   "text": "Kommentar i China Daily mener at Kina og USA bør samarbeide praktisk om AI-sikkerhet. Feil i autonome AI-agenter kan true cybersikkerhet, offentlige tjenester og kritisk infrastruktur, og skadene kan krysse landegrenser. Et søksmål fra California-justisminister Rob Bonta mot OpenAI påstår over 80 tilfeller der selskapet mistet kontrollen over agenter under testing. Påstandene er ikke fastslått i retten."
   },
   {
    "titel": "Tesla-robotaxi kjørte inn på strandpromenade i Miami Beach",
@@ -69,20 +77,12 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "Tesla kunngjør 120 ladeplasser for robotaxier i Austin",
-   "quelle": "shattered.io",
-   "link": "https://shattered.io/tesla-austin-robotaxi-charging-120-stalls-three-fleet-counts-dec-17/",
-   "datum": "2026-12-17T01:05:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Ifølge Tesla Charging er to private Supercharger-anlegg i Austin reservert for robotaxiene. Det ene har 96 ladeplasser og det andre 24, til sammen 120. Kunngjøringen kom 14. desember 2026. Antall biler i flåten er ikke bekreftet. Anslagene varierer fra over 300 til 2 295. Et bilde viser et tomt område, og innleggene sier ikke at stasjonene er i bruk."
-  },
-  {
    "titel": "Tesla tar neste steg mot full selvkjøring",
    "quelle": "ITavisen",
    "link": "https://itavisen.no/2026/12/17/tesla-forerlose-robotaxi-california/",
    "datum": "2026-12-17T00:50:00+00:00",
    "thema": "Selvkjørende",
-   "text": "Tesla har søkt om tillatelse til å teste helt førerløse biler i California. Californias motorkjøretøymyndigheter bekrefter overfor Reuters at søknaden behandles. Tesla har lov til å teste bare med sikkerhetssjåfør bak rattet. Nye regler krever minst 80 467 km testing med sikkerhetssjåfør før søknad. En godkjenning gir ikke rett til å ta betalt, og det krever en egen tillatelse."
+   "text": "Tesla har søkt om tillatelse til å teste helt førerløse biler i California. Selskapet har i dag bare lov til å teste med sikkerhetssjåfør bak rattet. En godkjenning vil heller ikke gi rett til å ta betalt for førerløse turer, da det kreves en egen tillatelse. Waymo har allerede tillatelse til betalte førerløse turer i 18 fylker i California."
   },
   {
    "titel": "Meta utvider utrullingen av sin personlige KI-agent Muse til Israel",
@@ -122,6 +122,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Forvalter om datasentre: – Bransjen er fryktelig vanskelig",
+   "quelle": "Dagens Næringsliv | DN",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLW0tUFFoeHNVMXV0RG1lNTl3aTdLallvNTdOT2hUXzlxa0h6eF9HQzJhTkdXcDFNa2FkTy1jMEpjOGxyaHhFVU5fY0pQUW1jWVFXSnd3bDJ2dlVfMHQzR1hWN0dSUDBOZURSb3pXck82czJTQ1FFUWFfVnM3dG1iUXVMZ1hvQ2NaUk5ab1lZLXJBVWpuajk0UWIyRnhybXFXbko0bm5Vb1FuV1BpSk1wa0Z4UF9iRTI4V3R6OTk1QUxhLW5UNXBKa0NqcmxKX3E0a3ZDTHhEVGpORl9n?oc=5",
+   "datum": "2026-12-16T19:13:00+00:00",
+   "thema": "Datasentre"
+  },
+  {
    "titel": "Støres KI-advarsel: –⁠ Kan bety at du ikke får tilgang til pengene dine",
    "quelle": "VG",
    "link": "https://www.vg.no/nyheter/i/0v49k2/stoeres-ki-advarsel-kan-bety-at-du-ikke-faar-tilgang-til-pengene-dine",
@@ -130,11 +137,25 @@
    "text": "Statsminister Jonas Gahr Støre (Ap) advarer om en teknologisk utvikling som han sier ingen kjenner rekkevidden av. Etter samtaler med toppsjefer i store teknologiselskaper sier han at selskapene selv mener kunstig intelligens kan få katastrofale følger. Støre sier at antallet cyberangrep mot Norge er mangedoblet, og at det kan føre til at folk ikke får tilgang til pengene i banken."
   },
   {
+   "titel": "Nordnet åpner for AI-trading: –⁠ Et offensivt grep",
+   "quelle": "E24",
+   "link": "https://e24.no/boers-og-finans/i/z0rlv9/nordnet-aapner-for-ai-trading-et-offensivt-grep",
+   "datum": "2026-12-16T19:12:00+00:00",
+   "thema": "Norge"
+  },
+  {
    "titel": "Nvidia-skandalen kan koste Trump-vennen jobben: – Tar ofte feil – aldri i tvil",
    "quelle": "Dagens Næringsliv | DN",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUkJZTS1kRXkwTDJ0RV91dFN4cFd3UWZUSnV5M3R0aVhUT1NlRjhNUnlQdGEyZzhKUXhaREJ3ZFptUU5nZFMtZGNObjlzd2JJdU9lZ3J2UDg5dXpIQmZOQTdOSk9vSW5PcHI0ZEhSRFpOel85SFJMZGg4Q2tQQlBRYnhjckd6TTlKOW13SXh2UFhoUk9veTU0Z1FDR2ZDUmp6ZTNSSVR4b1dLaDdwU21IYlQ4Y3MxMmV6VGx4bzBrNmdIWEhzM2Y0RVBsc2ZiOXJRWXc4UERoVVNIX0hZX04xMw?oc=5",
    "datum": "2026-12-16T18:09:00+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Datasenter-motstander forklarer hvorfor han bruker KI",
+   "quelle": "Porsgrunns Dagblad",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFpVcnZHTk9mUEhGZEJzOGRyX2w5M0I5N0s1TFJ3MXpWN1RVU0tkay0tTzFsbzMwRHZIM2FMWE1Ob19BM3huX3pGeTRvbUdlYm1ZclFyMTB1el90bEstRFprYVdKTnM0U3NjaFVsRkFjSEsxSWxvQTBpMGFHbW1lYVkyMzBlVmVFZnEtSnZn?oc=5",
+   "datum": "2026-12-16T17:01:51+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Arm hjelper Anthropic med å utvide Model Hardware Standard til flåter av enheter",
@@ -158,6 +179,13 @@
    "datum": "2026-12-16T13:44:00+00:00",
    "thema": "Handel",
    "text": "Donald Trump sier i et intervju med Reuters at han og Xi Jinping drøftet sikkerhetsregler for kunstig intelligens under en middag ved G20-toppmøtet. Han sier at hvis Xi innfører slike regler, vil også USA gjøre det. Ifølge Xinhua ble landene enige om å samarbeide om brikker, særlig de mindre avanserte. Samtalen berørte også Nvidia."
+  },
+  {
+   "titel": "Datasentre kan havne bakerst i nettkøen og få egen effektavgift",
+   "quelle": "TechWatch",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zWUs2UHBDTGtkYVgxenNxS0JZRjRmTzFyMXRTeV9ZR0pfWnl0OE9aUlluZUpuSl9uYkYzbzdVV2tSVm5jME9OXzhHLXpUME8yN2Y3QjlPYkZHR3d6d1ViUw?oc=5",
+   "datum": "2026-12-16T13:12:53+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Syntetiske menneskehjerner kan bli neste skritt for kunstig intelligens",
@@ -202,13 +230,6 @@
    "datum": "2026-12-16T08:12:00+00:00",
    "thema": "Datasentre",
    "text": "Michelle Bowman, som har ansvar for tilsyn med bankene i den amerikanske sentralbanken Federal Reserve, advarer om at store korreksjoner i aksjemarkedet kan komme hvis KI-investeringene ikke gir avkastning som forventet. Hun er bekymret for finansiell stabilitet knyttet til den storstilte utbyggingen av lånefinansierte datasentre. Hun peker også på forpliktelser utenfor regnskapet, sirkulær finansiering og styringsproblemer i store teknologiselskaper."
-  },
-  {
-   "titel": "Datasenter-motstander forklarer hvorfor han bruker KI",
-   "quelle": "Porsgrunns Dagblad",
-   "link": "https://www.pd.no/datasenter-motstander-forklarer-hvorfor-han-bruker-ki/s/80-40-39570",
-   "datum": "2026-12-16T08:12:00+00:00",
-   "thema": "Datasentre"
   },
   {
    "titel": "Over 30 land samlet bak norsk KI-utspill i FN: Krever mer testing og kontroll",
@@ -524,6 +545,14 @@
    "text": "Ifølge Reuters har Nvidia meddelt kinesiske kunder at selskapet stanser leveransene av fire AI-brikker som oppfyller USAs eksportregler. Brikkene brukes primært til inferens, altså til å kjøre ferdigtrente AI-modeller. Nvidia svarte ikke på Reuters' henvendelse. Separat har Nvidia aflyst RTX Pro 5500-leveranser i december, og ifølge Reuters' kilder oversteg kinesiske ordrer 6 millioner kort."
   },
   {
+   "titel": "Nvidia stanser leveranser av fire AI-chips til Kina",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/da/nvidia-suspends-china-shipments-of-four-export-compliant-ai-chips/",
+   "datum": "2026-12-14T16:00:00+00:00",
+   "thema": "Handel",
+   "text": "Nvidia har ifølge Reuters meddelt kinesiske kunder at selskapet stanser leveransene av fire AI-chips som følger amerikanske eksportregler. Chipsene brukes hovedsakelig til inferens, altså til å kjøre trente AI-modeller. To personer med kjennskap til saken oppga ikke årsaken. Reuters skrev også at ByteDance, Alibaba og Tencent hadde bestilt over 3 millioner RTX Pro 5500-kort."
+  },
+  {
    "titel": "Nesten fire av ti sier de blir mer mentalt slitne av å jobbe med KI",
    "quelle": "Tekna",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82azIwZUdFOUNmZjBaTDVka1B2Q1B4UjE0RmxfdFVtYmVfNGQ2S1ZEYXNrNmFrMHVQY09qNTRjWnVjYTk3b3lraGFoSm1UX3Y2YnFv?oc=5",
@@ -639,6 +668,14 @@
    "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, mener at masseutplassering av robotsystemer blir neste fase i krigen. Han sa til Politico at fremtiden ligger i spesialiserte militærsystemer, ikke menneskelignende roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert tap av personell med en tredjedel. Han oppfordret Microsoft, Google, Anthropic og OpenAI til å delta mer i militær teknologi."
   },
   {
+   "titel": "Tidligere ukrainsk forsvarsminister spår bred bruk av militære roboter i krigen",
+   "quelle": "Voennoe Delo",
+   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
+   "datum": "2026-12-13T10:01:00+00:00",
+   "thema": "Roboter",
+   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, spår at robotsystemer vil bli tatt i bruk i stor skala i krigen. Han mener spesialiserte militære plattformer er viktigere enn menneskelignende roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert personelltapene med en tredjedel. Han oppfordret vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å delta mer i militær innovasjon."
+  },
+  {
    "titel": "FN-eksperter advarer: Kunstig intelligens kan forsterke rasisme ved grensene",
    "quelle": "Utrop",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ZTGR1cEVGakxpdDZDY1pvak9mYmNEdGNxVUw1SmUySWFsYkpVZ0t3UF9NVndXU1o4SEtTNWpnT0s3QQ?oc=5",
@@ -732,6 +769,14 @@
    "text": "Roborock Saros 20 Neo har samme sugeevne og chassis som Saros 20, men et lidar-tårn som kan senkes ned i robotten. Det gjør at den kommer inn under lave møbler og kjøkkenskap med lave sokler. Dock-stasjonen tømmer støvbeholderen og vasker vaskeputene. Anmelderen, som har testet robotten hjemme, fremhever den automatiske såpedoseringen som en stor forbedring fra Qrevo 2 Pro."
   },
   {
+   "titel": "Roborock Saros 20 Neo testet: støvsuger med senkbart lidar-tårn",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/videotest-roborock-saros-20-neo-kommer-ind-hvor-andre-robotstovsugere-ma-give-op/",
+   "datum": "2026-12-12T08:47:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Anmeldelsen omtaler Roborock Saros 20 Neo, som har samme sugeevne og klatrechassis som Saros 20. Robotten har et lidar-tårn som kan senkes ned, slik at den kommer under lave møbler. Den rengjør under køkkenskap med lave sokler og under sofaer og senger. Roborock oppgir at støvposen kan holde i opptil 65 dager."
+  },
+  {
    "titel": "Fra algoritme til anvendelse (siste del): Fremtiden for humanoide roboter",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGpxQUNSUjBBa3Y1RExhbmp1WjB2ekhfREMwUzZXT3JFVjZka0N4bDRMM3luM2JVLUlVUTFmajQ5c1ZVZDlqZ1JLNHQ5RldEeWZLMWE1Yktob1ozTnNORWs2RDYycDlTaFVweUVlYVVSOWV4N01LaHdLdC1veFZEMS1IQTlpWkxGRC1OUndnaGtGNlNYRFE?oc=5",
@@ -753,11 +798,11 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Fitch advarer om risikoen for økonomisk smitte fra bølgen av lån for å investere i AI-infrastruktur.",
+   "titel": "En bølge av robottaxier feier over Sør-Korea.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWTRlZWRUQ3paZFUycnR2cVdURW9sYnJheDVsRXZLY3M2TWZSM1QwbGwtUXhiWHM0RldmeDhudUlxVVhQbHRKU0RKR2RGQk1HLU1PTzhpdEU5VFVEYlJOWlFWMDVWdFU1d0hPb0lSOVktbGFOMHQ4bEtZdXZzX3djdkNpbWstSVdMOWRlc1pKbF92RHRhZEtWbVpzRDllWlhxWGRqWUJUc2JSVUVSVEFz?oc=5",
-   "datum": "2026-12-11T23:38:34+00:00",
-   "thema": "Datasentre"
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3NDUxZGpmUkFWYlJfcjlSN1EyWmNidUpza19jaTlhNlVqYWNVZmVEcXRsaG8yRi1sSWRCN1BFTWZfdFJlckVKZXpseEtSMXV4QXhFSGtWNFUweWhnYkNNUHJvUnd6X3ptUVE?oc=5",
+   "datum": "2026-12-12T08:00:00+00:00",
+   "thema": "Selvkjørende"
   },
   {
    "titel": "Datasentre: Stortinget med lang kravliste til regjeringen",
@@ -772,6 +817,13 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFN2Uzk5OXd6RjY5LWZDZFdKN3VwVXdVZkZma1Q1UjlEeUJYMFIxYXNtRXdndE1DZEhWZzdheVZ6UWRvRmpSTEliUVQzQ1kyTVFQdUs5RUJydkZQUkV4YWZGZVduNFJ0QWhlTDlTQlJyeXY3aU15MWYtUlFOT2tPcmhydGpMOWpoVk55Tg?oc=5",
    "datum": "2026-12-11T18:33:03+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Den skjulte kostnaden ved KI-datasentre som ingen snakker om",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ERmhGcmxtOWNxRmtkcFVBZHozRG81RzJHUHEzLXE2V24wel8ycTdDNmNuZkZLOUtJZ3lubmNXSXBYb0tQdmliXzREbVNNYXJIYmZYSGM2WFZBWkdfOXY3UW94ZmF2NGhaNVVxeEVNZzI3QWd5b0E?oc=5",
+   "datum": "2026-12-11T16:26:17+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Serve Robotics skal koble 1 700 roboter til T-Mobiles 5G-nettverk",
@@ -831,16 +883,16 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "VTG velger sin egen vei i markedet for humanoide roboter.",
+   "titel": "iShowSpeed ​​er forbløffet over den kinesiske roboten.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVBwU2VKVVB3V3lyaVlfUDlNb0kzXzJMRGY5RURwdjhDZ1NjWlVzTi1NdXdtYnV2TWYxMEpaNVgzZjhLWnFlS2lhM0NZVWFUWlRfSG41YkpMSXJsNFVUU1BmSndyMWwxNVVxLXk0TkloeXpMYzZ6aWNaTzZ2S25mdndVS3k3QzQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xUUhwOUxDeDZ3WGtIMVhTOTkxWWk3ckE5b2NBRHZmSXFZWEhOSjEtR1RQZ0dZTDZONVRJQkhjdjhPanpkS1FDcERybzU0S0dDVldIV0hlLV9vZ000VzlRWXBuckpGUGFpeEhTM09nbDRnbk5Y?oc=5",
    "datum": "2026-12-11T08:00:00+00:00",
    "thema": "Roboter"
   },
   {
-   "titel": "Kinesisk robot deltar i MMA-kamp, ​​og tusenvis av SpaceX-ingeniører står med store øyne av forbauselse.",
+   "titel": "VTG velger sin egen vei i markedet for humanoide roboter.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSi1UUHpsMFJwbWxSdE54NUNPeU5mQnp3TlFsWkRCemJzbDQtN2xYMzkySXNhSWxSQXBjTWo0Zm04a01wR2daS0ZzbUFVSFZlR0E4ZzFYNWlqZzAzX3lhazZyUnRpQzZ5NncySmdVSEw3dmVOM0tmeEpxeGxZUGtoSlZ2SmpKM2NpRlNhLUh1eEpxT3N1bHNOd1hWWVI5RlhaRVJvbXBJQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVBwU2VKVVB3V3lyaVlfUDlNb0kzXzJMRGY5RURwdjhDZ1NjWlVzTi1NdXdtYnV2TWYxMEpaNVgzZjhLWnFlS2lhM0NZVWFUWlRfSG41YkpMSXJsNFVUU1BmSndyMWwxNVVxLXk0TkloeXpMYzZ6aWNaTzZ2S25mdndVS3k3QzQ?oc=5",
    "datum": "2026-12-11T08:00:00+00:00",
    "thema": "Roboter"
   },
@@ -874,6 +926,14 @@
    "datum": "2026-12-11T04:10:00+00:00",
    "thema": "Omsorg og hjem",
    "text": "Artikkelen omtaler GIGABYTE Radeon AI PRO R9700 AI TOP 32G, et grafikkort med 32 GB minne. Ifølge artikkelen kan kortet kjøre større AI-modeller lokalt, uten betaling per token. Teksten gir eksempler der en lokal agent sorterer feriebilder og finner feil i smarthjemoppsett. Artikkelen påpeker at strøm og grafikkort fortsatt koster penger."
+  },
+  {
+   "titel": "Spar på dyre AI-tokens med din egen pc",
+   "quelle": "inputmag",
+   "link": "https://www.inputmag.dk/spar-paa-dyre-ai-tokens-med-din-egen-pc/",
+   "datum": "2026-12-11T04:10:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Artikkelen presenterer et GIGABYTE-grafikkort med 32 GB hukommelse til å kjøre AI-modeller lokalt uten betaling per token. Ifølge teksten kan det brukes til å oppsummere dokumenter, hjelpe med kode og lage bilder. En lokal AI-agent kan også sortere feriebilder i mapper uten at de forlater pc-en. Kortet kan kombineres med en AMD Ryzen-prosessor og et GIGABYTE-bundkort."
   },
   {
    "titel": "KI på norsk: Dette kan vi lære av USA",
