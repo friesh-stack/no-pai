@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:20:44.238506+00:00",
+ "aktualisiert": "2026-12-19T11:28:15.301799+00:00",
  "meldungen": [
   {
    "titel": "Flytende offshore datasentre: En ny retning for å møte AIs energibehov.",
@@ -159,6 +159,14 @@
    "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet «Tesla Robot Taxi». Søknaden dekker blant annet selvkjørende elbiler, bookingprogramvare og utleie. Den ble levert 14. desember og venter fortsatt på behandling hos sveitsiske myndigheter. Tesla har også tatt Cybercab til Zürich og bedt om godkjenning av sitt system for assistert kjøring."
   },
   {
+   "titel": "Tesla søker om robotaxi-varemerke i Sveits",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+   "datum": "2026-12-18T09:35:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla har søkt om varemerket «Tesla Robot Taxi» i Sveits, ifølge nye filinger. Søknaden, datert 14. desember, er fortsatt under behandling hos sveitsiske myndigheter. Den dekker blant annet autonome elbiler, bestillingsapper for robotaxi og bildeling mellom privatpersoner. Tesla har også brakt Cybercab til Zürich og søkt om godkjenning av sitt assistert-kjøresystem, med svar ventet innen årsskiftet."
+  },
+  {
    "titel": "Forslag kan stoppe datasen­terplaner: - Vi gir oss ikke",
    "quelle": "Avisa Sør-Trøndelag",
    "link": "https://www.avisa-st.no/nyheter/n/xJ4PJV/forslag-kan-stoppe-datasenterplaner-vi-gir-oss-ikke",
@@ -293,6 +301,14 @@
    "text": "Artikkelen tar for seg hvor ladestasjonen til en robotstøvsuger kan plasseres. Den viser fire måter å innrette det på. Roomba 205 DustCompactor Combo komprimerer støvet i roboten, mens Roomba 115 Combo med AutoEmpty tømmer støvet selv. Eufy Omni C20 og Roborock Qrevo S Pro kan også håndtere mopper. Artikkelen anbefaler å måle frihøjden under møblene før man sammenligner priser."
   },
   {
+   "titel": "Robotstøvsugeren under sofaen: hvor skal ladestasjonen stå?",
+   "quelle": "Ekstra Bladet",
+   "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Artikkelen forklarer hvordan en ladestasjon til robotstøvsuger kan plasseres. Robotten kan komme under sofaen, mens stasjonen ofte tar mye plass i entréen. Først velges stedet for lading og tømming, deretter måles frihøyden under møbler. Stasjonene varierer: noen tømmer støvet automatisk, andre har vanntanker til moppevask. Robottens høyeste punkt må også måles. Tykke tepper og lave tverrstivere kan påvirke adgangen."
+  },
+  {
    "titel": "Podkast: Roboter, nye byggeregler og anbudsfall",
    "quelle": "Bygg.no",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmQxeFljendtQ0NxSTJOa2Jac3Y2Z2ZVVTQxUWIyNDBQdDJKXzFOdjRiQnZsZ0pWMU5ZQzlmSkZnSlRneE5kUk1RUlJpYXQyTnZ2ZExyLWhKSUh6Tm1IcGxFYjBZSG9TS2VqZnlBQnNFRUhab0Rzbm5sdzhvQU1abThSQ3ZiUDdwbzA0cjU2RXc0dEFyeVF4QTJn?oc=5",
@@ -342,6 +358,13 @@
    "datum": "2026-12-17T13:44:00+00:00",
    "thema": "Handel",
    "text": "USAs handelsminister Howard Lutnick skulle i Senatet forklare, hvordan Nvidias brikker ble sendt utenom eksportforbudet og inn i Kina. Ifølge artikkelen pekte han på alle andre enn seg selv og sa at andre hadde gjort noe galt. Artikkelen nevner også at president Donald Trump neppe blir fornøyd med hvordan Lutnick håndterte saken."
+  },
+  {
+   "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
+   "quelle": "Politiken",
+   "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
+   "datum": "2026-12-17T13:44:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "AI-agenter og roboter får sin egen «svarte boks»",
@@ -702,12 +725,12 @@
    "text": "Donald Trump og Xi Jinping diskuterte AI-sikkerhetsregler under en middag ved G20-toppmøtet. Trump sa til Reuters at han vil innføre slike regler dersom Xi gjør det. Ifølge Xinhua ble de to enige om samarbeid om chipsektoren, særlig de mindre avanserte brikkene. Nvidias toppsjef Jensen Huang er beskyldt av amerikanske myndigheter for forhold til en mulig kinesisk agent, noe Kina avviser."
   },
   {
-   "titel": "Trump vurderer å følge Kinas linje i AI-regler",
+   "titel": "Trump vurderer å følge Kinas linje på AI-regler",
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/international/ECE19934741/trump-overvejer-at-foelge-kinas-kurs-omkring-airegler/",
    "datum": "2026-12-16T13:44:00+00:00",
    "thema": "Handel",
-   "text": "Donald Trump og Xi Jinping diskuterte regler for kunstig intelligens under en middag ved G20-topmøtet i USA. Trump sier i et intervju med Reuters at han vil innføre AI-regler hvis Xi gjør det. Trump avviste et globalistisk regime for AI-regulering. Ifølge kinesisk Xinhua ble USA og Kina enige om å samarbeide om chips. Nvidia-sjef Jensen Huang nevnes også."
+   "text": "Donald Trump og Xi Jinping diskuterte sikkerhetsregler for kunstig intelligens under en middag ved G20-toppmøtet i USA, ifølge et intervju med Reuters. Trump sier at han vil innføre regler hvis Xi gjør det. Han avviste et globalt regime for å regulere AI. Ifølge Xinhua ble landene enige om samarbeid om brikker, som Trump sier gjelder mindre avanserte brikker."
   },
   {
    "titel": "Datasentre kan havne bakerst i nettkøen og få egen effektavgift",
