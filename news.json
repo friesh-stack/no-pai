@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:01:38.137875+00:00",
+ "aktualisiert": "2026-12-19T11:20:44.238506+00:00",
  "meldungen": [
   {
    "titel": "Flytende offshore datasentre: En ny retning for å møte AIs energibehov.",
@@ -37,6 +37,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Flytende datasenter installeres i Norge",
+   "quelle": "Stavanger Aftenblad",
+   "link": "https://www.aftenbladet.no/innenriks/i/aGWay5/flytende-datasenter-installeres-i-norge",
+   "datum": "2026-12-19T03:09:00+00:00",
+   "thema": "Norge"
+  },
+  {
    "titel": "Russisk humanoid robot demonstrerer imponerende evner.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWElTU0pOQlhyekVOZmxKamZ6OWlJck5OaXFDMEV0VC0xdVJfdmVHNXlYLWxJTG16OXBMNkViclFvMmFsYjVnSDFueUJrRG10ZG1HcTc2bkdGN0VfTnJkclVSR2k0eWxZbEJUSzhHMmpjQW5sRl93Vm00Z1JRUnhycGp3WQ?oc=5",
@@ -63,6 +70,13 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVJUU1ZlSnc1LVNEQTFiZWYzZnBUcnYwYTZkTFZzU2E5YnhkUTdnbzNqclMtVzM5MF9UMmJIa3N1bGU2STE0UjE5LTA2XzJ3ZVZsaW9iTHRNOW9tZEJ3alFvZEwtZ3JWNEpLZ3hmNzd2TGJ4MlFpd0dESnNNdTcwa2RYVDd1X1A2UG9oTG0zQzhnMUlvSWhPQkh0RmRUZjJyVjI0U2RJTFF3OHBu?oc=5",
    "datum": "2026-12-18T17:37:35+00:00",
    "thema": "Norge"
+  },
+  {
+   "titel": "Godkjenning av standarden for robotidentifikasjonskoder i Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3lkT1JfaEhfMzFLVEdMVDR1cHA2cW9NSXZVal8yRVBpMzJIcGJrVlRGODg4a2dDRG5nVHpDS3JuX2JWMWE2cUFGMk1NeWVJb01XSVJJQnJKalo3N0NsVXlRT25ROEtmb25FbEdZd3pqVVFLeHNFbmhqS3RSVGpnb0dwa0pUemdNTVhDSA?oc=5",
+   "datum": "2026-12-18T17:26:32+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Drømmetomta for datasenter er ute av planforslaget: – Men vi gir oss ikke",
@@ -97,7 +111,7 @@
    "quelle": "Martin Cid Magazine",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGVyMVh4aTRfSm9xMi0xb3F0MGxtdGtha3V0Y3NuMV85QjQxczBTYTRsQkxySUZvcG1sMGw3LTZ1d1ZHZXBaNmlnWGJrQ2tVZ0N0ODdHNnV4aGxJeU1IcktBLXZWM0xxMldkRjJRYTBWZHBnSjFmTlZLcWRUaDlDODNEdDJWYkg1VjhIdEpqM3RPeWIzZjFVUA?oc=5",
    "datum": "2026-12-18T15:10:09+00:00",
-   "thema": "Roboter"
+   "thema": "Norge"
   },
   {
    "titel": "Kappløpet om å integrere roboter i dagliglivet i Asia.",
@@ -114,11 +128,12 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "Flytende datasenter installeres i Norge",
-   "quelle": "Stavanger Aftenblad",
-   "link": "https://www.aftenbladet.no/innenriks/i/aGWay5/flytende-datasenter-installeres-i-norge",
-   "datum": "2026-12-18T13:09:00+00:00",
-   "thema": "Norge"
+   "titel": "Ackman satser på Uber i robotaksi-kappløpet",
+   "quelle": "Yahoo Finance",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-bets-uber-robotaxis-190006996.html",
+   "datum": "2026-12-18T11:00:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Pershing Square-grunnlegger Bill Ackman har gått inn for Uber som en mulig vinner i robotaksi-kappløpet. Ifølge ham kan flere leverandører av selvkjørende biler styrke Ubers plattform. Uber har avtaler med blant andre Rivian, Lucid og WeRide. En bruker i sosiale medier mener at konkurranse mellom selvkjørende biler er god for Uber, og Ackman er enig."
   },
   {
    "titel": "Asia i kappløpet om å integrere roboter i hverdagen.",
@@ -136,6 +151,14 @@
    "text": "Tesla har sendt inn en søknad om varemerket «TESLA ROBOT TAXI» i Sveits, ifølge nye dokumenter. Søknaden dekker selvkjørende elbiler, appbasert bestilling, flåtestyring og utleie, samt tjenester for deling av biler mellom privatpersoner. Den ble levert 14. desember og venter fortsatt på behandling. Selskapet har tatt med Cybercab til Zürich. Beslutning om kjøreassistent ventes innen årets utgang."
   },
   {
+   "titel": "Tesla søker om varemerke for Robotaxi i Sveits",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+   "datum": "2026-12-18T09:35:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet «Tesla Robot Taxi». Søknaden dekker blant annet selvkjørende elbiler, bookingprogramvare og utleie. Den ble levert 14. desember og venter fortsatt på behandling hos sveitsiske myndigheter. Tesla har også tatt Cybercab til Zürich og bedt om godkjenning av sitt system for assistert kjøring."
+  },
+  {
    "titel": "Forslag kan stoppe datasen­terplaner: - Vi gir oss ikke",
    "quelle": "Avisa Sør-Trøndelag",
    "link": "https://www.avisa-st.no/nyheter/n/xJ4PJV/forslag-kan-stoppe-datasenterplaner-vi-gir-oss-ikke",
@@ -150,18 +173,18 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Hyundai investerer over 4 milliarder dollar i å bygge neste generasjons AI-infrastruktur.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDVtektSSUMwZG9fRnlPV1pRVlZ1dlRGTmVNZEZIc2E0QzZ6ZEQ4eHZ3MUFzSTVxcjZydFA5N2ZHNG1zUHZMNWU4Yk56NE9KakZOYjFRUHZpbmVDR1VQQ0trd2pMUHZyQmIwdXMzM2xMbHZSTmJDRlB2TVZwb2VNZWhPdE00NWVzSjU5Vg?oc=5",
+   "datum": "2026-12-18T06:37:31+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "AI-boom: Fire ganger så mange betaler for tjenester",
    "quelle": "Finansavisen",
    "link": "https://www.finansavisen.no/teknologi/2026/12/18/8404765/ai-boom-fire-ganger-sa-mange-betaler-for-tjenester",
    "datum": "2026-12-18T02:45:00+00:00",
    "thema": "Norge"
-  },
-  {
-   "titel": "SNU og LG Electronics planlegger et felles forskningssenter for fysisk KI",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSlJERzY0aDJ6bDFGV1ZHeHoxTjFSUzJHOGk2Nkc4VFpSTGg1RmRmNzlCRWJkZWpRTThHV2NGbEZudGsxRTVST3BxczVEN2JzSmE3NmxKM1hwOTFpQzdpcGpodFR3Tlk0eHFwOXhmLVF5bWp0R3VpM1ZWbWd5UU1KbjlPS0cwcVNON1JJa0hmcw?oc=5",
-   "datum": "2026-12-18T02:10:04+00:00",
-   "thema": "Roboter"
   },
   {
    "titel": "WeRide starter masseproduksjon av robotaxi med førerplass på høyre side",
@@ -313,11 +336,12 @@
    "text": "Den amerikanske handelsministeren Howard Lutnick skulle forklare i Senatet hvordan Nvidias brikker ble sendt utenom eksportforbudet og inn i Kina. Ifølge artikkelen pekte han på alle andre enn seg selv. Artikkelen beskriver at han i stedet sa at andre hadde gjort feil. Saken omtales i artikkelen som en stor skandale."
   },
   {
-   "titel": "Lutnick gav de andre skylden for Nvidia-kaos",
+   "titel": "Lutnick legger skylden på andre for Nvidia-kaos",
    "quelle": "Politiken",
    "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
    "datum": "2026-12-17T13:44:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "USAs handelsminister Howard Lutnick skulle i Senatet forklare, hvordan Nvidias brikker ble sendt utenom eksportforbudet og inn i Kina. Ifølge artikkelen pekte han på alle andre enn seg selv og sa at andre hadde gjort noe galt. Artikkelen nevner også at president Donald Trump neppe blir fornøyd med hvordan Lutnick håndterte saken."
   },
   {
    "titel": "AI-agenter og roboter får sin egen «svarte boks»",
@@ -683,7 +707,7 @@
    "link": "https://jyllands-posten.dk/international/ECE19934741/trump-overvejer-at-foelge-kinas-kurs-omkring-airegler/",
    "datum": "2026-12-16T13:44:00+00:00",
    "thema": "Handel",
-   "text": "Donald Trump og Xi Jinping drøftet AI-sikkerhetsregler under en middag ved G20-toppmøtet i USA, ifølge Trump i et Reuters-intervju. Trump sier han vil innføre regler dersom Xi gjør det. Han avviste et globalistisk regime for AI-regulering. Den britiske statsministeren Andy Burnham har advart om en farlig AI-hendelse. Xinhua melder at landene er enige om å samarbeide om chips."
+   "text": "Donald Trump og Xi Jinping diskuterte regler for kunstig intelligens under en middag ved G20-topmøtet i USA. Trump sier i et intervju med Reuters at han vil innføre AI-regler hvis Xi gjør det. Trump avviste et globalistisk regime for AI-regulering. Ifølge kinesisk Xinhua ble USA og Kina enige om å samarbeide om chips. Nvidia-sjef Jensen Huang nevnes også."
   },
   {
    "titel": "Datasentre kan havne bakerst i nettkøen og få egen effektavgift",
@@ -1116,18 +1140,18 @@
    "thema": "Roboter"
   },
   {
-   "titel": "SERES lanserer AIROB for å overføre kjøretøyteknikk til fysisk KI",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2hLU1pLNnh6RmNiV1MzSmg0RmhNZUVNZUdIaEdKR2F2Wi1jQVpWQXd3WERjbkhqSk5JYkNjdFJEVkxnN2lfNXVCYXNTMm9UbTZwd3lSRHJhZTVuTnlFdjdyWkwwVkcxRmNxck9PcTZ1eE03eFFBYnEzbGlFWW5IaEhiczV1RHhLVnRkY21kZTBvSmxWb0hV?oc=5",
-   "datum": "2026-12-14T07:45:02+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Stortinget med lang kravliste om norske datasentre",
    "quelle": "Kode24",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRkd0emRRa09PTnRSek5UbVBpNHkwSG1TRE1rcmU0YTAwOFdqdmNLMjE1bzI4U3NpTld3UWdDRm1RMWIxWDV3bi1OTUpCOUFKUnF4V0FmRU53UzJFNEJFTmJ4eGozWWVxNWJuTzJ3SWtqRWJOTzM5dUQ0ZXg4QnhkS0ZuMnpuZ09hZVc3ZExqQ3FxUQ?oc=5",
    "datum": "2026-12-14T07:16:15+00:00",
    "thema": "Datasentre"
+  },
+  {
+   "titel": "AI-roboter skapte furore i gågaten Ho Guom på TECHFEST 2026.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1FRc3ZJVTMtb1RkNHpQWUV1S1Vma3g4OHVOYnBtM1FTMXJkZWFaT3YyM2dreFNlanROWU5qOWtfbXlHMXA1b3hhcFJnSG1MQWtwelE4UkZsT2VPakN0UEt2RVVpWi1HVjhUTW5VRExJWnlSc0ZLR0hCRzVZNmM4MUgzbW0?oc=5",
+   "datum": "2026-12-14T06:23:37+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Rivian D2: Uber skal kjøpe 10 000 robotaxier uten sjåfør",
@@ -1326,13 +1350,6 @@
    "quelle": "Nettavisen",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQkFONHBDdGg3Y0pBSGhHRXFmb0JrdDc4WEtEUWVBTVJMaXpoVXhZOE5BRFMtc2M1ZlV4NFBRaGFqbkdLR2FGUkFXS0VzSHNnZWh5Z2p0Qk1mUjZrY2RXR2lNMllqNHdTWmxiOERpeUd4QmRPSU9ka0JEZTQ2MWVhMEY4QzBIXzBVTE1XUUVBZjlWeGFkbkE?oc=5",
    "datum": "2026-12-12T12:56:19+00:00",
-   "thema": "Norge"
-  },
-  {
-   "titel": "Datasentre: Stortinget med lang kravliste til regjeringen",
-   "quelle": "Rana No",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWhsUDl5RzM0cnZKcnMzLXR2X0plelpUWF9CSXRaMmRKZjVEclg1TTN6ZVp2TmpyNHNPRDNzQ3pIbUc4cUdYNE5zZ3pLaFhFaEI1aU0wb09RcTVEMjN6dUpBWmV1RldoUFE4RkdKN1BLWGJCaVZ2XzBRWHBLTFZIY1dVbkFhamphTDBMWFdLTWZjaWRXTHh4MQ?oc=5",
-   "datum": "2026-12-12T11:12:57+00:00",
    "thema": "Norge"
   }
  ]
