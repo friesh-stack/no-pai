@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T09:08:43.702183+00:00",
+ "aktualisiert": "2026-12-20T10:58:02.122394+00:00",
  "meldungen": [
   {
    "titel": "AI, datasenter og energiverksted: Infrastruktur for tosifret vekst",
@@ -44,12 +44,36 @@
    "thema": "Roboter"
   },
   {
+   "titel": "California krever åpenhet om driftsområder for selvkjørende biler",
+   "quelle": "TecnoAndroid",
+   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
+   "datum": "2026-12-20T02:21:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Myndigheten CPUC i California har vedtatt regler for selvkjørende biler. Operatørene må offentliggjøre driftsområdet sitt, med kart over betjente områder, tidsrom, veityper og værforhold. Regelen ble vedtatt 3. desember 2026. Tesla mente at slik innsyn ville avsløre konfidensielle opplysninger. Kommisjonen valgte en mellomvei der tekniske detaljer og algoritmer forblir skjult. Tesla Robotaxi har tillatelse til testing med sikkerhetssjåfør."
+  },
+  {
+   "titel": "Tesla vil utvide fabrikken i Grünheide for robotaxier",
+   "quelle": "Berliner Kurier",
+   "link": "https://www.berliner-kurier.de/article/1-tesla-gruenheide-ausbau-robotaxis-millionen-jobs-10720285",
+   "datum": "2026-12-20T01:12:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla planlegger å utvide fabrikken i Grünheide nær Berlin med en ny hall der det kan produseres opptil én million robotaxier. Ifølge selskapet koster investeringen rundt tre milliarder euro, og flere tusen ansatte skal rekrutteres. Produksjonsstart er ventet i 2029. Tesla tester også en shuttle-tjeneste for lærere, der en sikkerhetssjåfør sitter bak rattet. Lokale grupper frykter konsekvenser for et vannbeskyttelsesområde."
+  },
+  {
    "titel": "Tesla forbereder salg av selvkjørende Cybercab til utvalgte kjøpere",
    "quelle": "Mint",
    "link": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html",
    "datum": "2026-12-19T19:54:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla forbereder å levere selvkjørende Cybercab-biler til utvalgte kjøpere. Bilen koster 29 990 dollar, og et månedlig abonnement på 299 dollar kreves for selvkjøringsfunksjonene. Eierne kan bare kjøre i områder godkjent av Tesla og kan ikke bruke bilene kommersielt. NHTSA undersøker bilens samsvar med sikkerhetsstandarder. En robotaxi i Round Rock traff en kollisjonsdemper etter et unnvikende manøver. Ingen ble skadet."
+  },
+  {
+   "titel": "Tesla forbereder salg av Cybercab til utvalgte private kjøpere",
+   "quelle": "Mint",
+   "link": "https://www.livemint.com/companies/news/elon-musk-s-tesla-pushes-through-to-bring-29-990-driverless-cybercab-to-americans-but-crash-clouds-ambitions-11797738295228.html",
+   "datum": "2026-12-19T19:54:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla forbereder salg av Cybercab, en toseters bil uten ratt og pedaler, til utvalgte private kjøpere. Ifølge The Wall Street Journal har en eiendomsmegler i Austin bestemt seg for å kjøpe en, men har ennå ikke fått bilen. Prisen er 29 990 dollar, med et månedlig abonnement på 299 dollar for selvkjørende funksjoner. NHTSA undersøker om bilen oppfyller sikkerhetskrav."
   },
   {
    "titel": "Ønsker å bygge giga-datasenter – får ikke strøm før etter 2040",
@@ -67,11 +91,27 @@
    "text": "Elon Musk skrev på X 6. november at Tesla vil avvikle produksjonen av Cybertruck ved fabrikken i Texas rundt midten av neste år, for å gi plass til økt produksjon av Cybercab. Fortune gjengir innlegget, og andre medier omtalte nyheten. Artikkelen fant ingen bekreftet beskrivelse av en «Collectible mode»-funksjon for bilen i programvarenotater eller prisguider."
   },
   {
+   "titel": "Tesla avvikler Cybertruck-produksjon i Texas, samlermodus ubekreftet",
+   "quelle": "shattered.io",
+   "link": "https://shattered.io/tesla-cybertruck-collectible-mode-zero-specs-mid-2027-wind-down-dec-20/",
+   "datum": "2026-12-19T16:00:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Artikkelen konstaterer at det ikke finnes bekreftet informasjon om hva en såkalt samlermodus i Cybertruck gjør. Den eneste bekreftede opplysningen er et innlegg Elon Musk skrev på X 6. november. Ifølge innlegget vil Tesla avvikle produksjonen av Cybertruck ved fabrikken i Texas rundt midten av neste år, for å gi plass til mer Cybercab-produksjon. Påstandene om samlermodusen er ubekreftede."
+  },
+  {
    "titel": "Hva skal vi leve av når robotene tar jobbene?",
    "quelle": "Dagbladet",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6aU1yQ0l3RFhLQWF3Zjlqa01UUk1iamxUWGlERlVmVlgxLWk3dzdhN3p2RTNCZXNXMDZrM0NiczRmeU5GUVRYQUx2Vk9mNndCVy1NajQ3amtOQ2VxeXh1TlJqNFFMR24yVWhJWVN5MzduMW9DOUE?oc=5",
    "datum": "2026-12-19T12:51:05+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "To Tesla-robotaxier havnet i ulykker på 24 timer",
+   "quelle": "InSella.it",
+   "link": "https://www.insella.it/news/robotaxi-tesla-2-incidenti-24-ore-tutti-motociclisti-vittime-della-guida-assistita-81611",
+   "datum": "2026-12-19T12:00:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "To Tesla-robotaxier havnet i ulykker på 24 timer, uten skadde. I Round Rock i Texas stanset en tom bil mot et autovern etter en unnvikelsesmanøver, ifølge politiet. Dagen etter kjørte en annen inn på en gangsone i Miami Beach. Systemer for privatbiler krever en sjåfør som overvåker veien, og flere motorsyklister har omkommet i ulykker med dem."
   },
   {
    "titel": "Må neste generasjon kunstig intelligens bli et strømsluk?",
@@ -88,12 +128,12 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Katt stanset Tesla-robotaxi i Miami, Musk lover forbedringer",
+   "titel": "Katt stanset Tesla-robotaxi i Miami i to minutter",
    "quelle": "Ámbito Financiero",
    "link": "https://www.ambito.com/autos/un-gato-dejo-varado-un-robotaxi-tesla-plena-calle-y-elon-musk-salio-responder-n6357083",
    "datum": "2026-12-19T11:00:00+00:00",
    "thema": "Selvkjørende",
-   "text": "En katt stoppet en Tesla Cybercab-robotaxi på en gate i Miami i to minutter. Passasjeren, en advokat, ba AI-assistenten Grok om hjelp, men fikk beskjed om at den ikke kunne kjøre bilen. Til slutt gikk katten av veien, og bilen kjørte videre. Elon Musk svarte på videoen med en latterlatter og lovet forbedringer, uten å si hvilke eller når."
+   "text": "En katt stanset en Tesla Cybercab-robotaxi på en gate i Miami i to minutter. Passasjeren, en advokat, filmet episoden. Systemet registrerte dyret og stanset bilen, som mangler ratt og pedaler. Passasjeren ba AI-assistenten Grok om hjelp, men den kunne ikke kjøre bilen. Til slutt gikk katten av veien, og robotaxien kjørte videre. Elon Musk lovet forbedringer."
   },
   {
    "titel": "Flytende offshore datasentre: En ny retning for å møte AIs energibehov.",
@@ -161,13 +201,6 @@
    "thema": "Datasentre"
   },
   {
-   "titel": "Flytende datasenter installeres i Norge",
-   "quelle": "Stavanger Aftenblad",
-   "link": "https://www.aftenbladet.no/innenriks/i/aGWay5/flytende-datasenter-installeres-i-norge",
-   "datum": "2026-12-19T03:09:00+00:00",
-   "thema": "Norge"
-  },
-  {
    "titel": "Vietnamesisk konkurranse om innovasjon og digital omstilling i industrien",
    "quelle": "Tạp chí Công Thương",
    "link": "https://tapchicongthuong.vn/video/gioi-thieu-doi-thi-rang-dong-tai-chung-ket-cuoc-thi-doi-moi-sang-tao-chuyen-doi-so-nganh-cong-thuong-575338.htm",
@@ -225,6 +258,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Flytende datasenter installeres i Norge",
+   "quelle": "Folkebladet",
+   "link": "https://www.folkebladet.no/norgeogverden/n/qORVO0/flytende-datasenter-installeres-i-norge",
+   "datum": "2026-12-18T16:00:00+00:00",
+   "thema": "Norge"
+  },
+  {
    "titel": "Tilrettela for TikToks datasenter som ordfører – fikk konsulentoppdrag for entreprenøren",
    "quelle": "inyheter.no",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjVwY3F4a0hhYWdObUN2aXRTMXBHWEx3RUJXaDZNV3NNblVlVFlSTmlQVk02b1Roa1JUdEpKT0U5ckNCOHctcmFUcUxKekpLaFVHa0lCWWl4SWlOM19sakg3Z0h4RWVyTTNES1Z0WWVYa1QxQ1VoRjNlenVEbmhoR05ZeWdYeXptdFdOWTZIamItajdoamllTUNrQlJsWURVeG1zRTdWT1NaWWduMXlhNGJPVDNPRzNYQVE?oc=5",
@@ -251,13 +291,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1J0OG1DV19Mc1hCcW9RWmhUZlpXVzd3c2VzdG8zbjF1Ujl0RWRydzdjdWE4dkxtaEdkV3FOTGtpc0Ffemt3SVhCNmVSUVNiR1phMURPdDFxdlNJTWF0WnNYZnZINDBZWDFHX2FkYVFuTVFxTE9FanlEakZIVWhTUExYME5qQTJHSXFaWVVUTGFKTXphSjVGTFI1dw?oc=5",
    "datum": "2026-12-18T13:33:05+00:00",
    "thema": "Datasentre"
-  },
-  {
-   "titel": "Hvordan kan kunstig intelligens påvirke regnskapsbransjen?",
-   "quelle": "Regnskap Norge",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRlV0RFpYOVRvd2xPX21ubVFjS2dmVjhWeXN0WVQtVnJsN1NWSWtaTkxlV0FkMjRENjFpdzhtTXJDRG5tWUlsRTNFckdRVkdQYmlScnYwbW11Q3JWWkdheGNqRXlVNVpraVVtYTBTNkNQNXFOcjNDeDhvMi0wYnpCeTVXTXZMWFMwMUctOUdtYmx0RXljM1hib1ZSNVhKQk41Mjg0dXVNOXY0UGkzMHVMQ015aw?oc=5",
-   "datum": "2026-12-18T11:54:40+00:00",
-   "thema": "Norge"
   },
   {
    "titel": "Ackman satser på Uber i robotaksi-kappløpet",
@@ -305,6 +338,21 @@
    "datum": "2026-12-18T09:35:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla har sendt inn en varemerkesøknad i Sveits for navnet «TESLA ROBOT TAXI», som dekker autonome elbiler, programvare for turbestilling og flåtestyring samt peer-to-peer-bildeling. Søknaden ble sendt 14. desember og venter på behandling av sveitsiske myndigheter. Selskapet har dessuten bedt sveitsiske veimyndigheter om godkjenning av sitt system for assistert kjøring, og en avgjørelse er ventet innen årsslutt."
+  },
+  {
+   "titel": "Tesla søker varemerke for Robotaxi i Sveits",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-expand-robotaxi-switzerland/",
+   "datum": "2026-12-18T09:35:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla har sendt inn en søknad om varemerke i Sveits for navnet Tesla Robotaxi. Den dekker selvkjørende elbiler, tjenester for å bestille turer og transport av passasjerer og varer, samt bildeling mellom privatpersoner. Søknaden er fortsatt under behandling hos de sveitsiske myndighetene. Tesla har tatt en Cybercab til Zürich og bedt om godkjenning av sitt assisterte kjøresystem i Sveits."
+  },
+  {
+   "titel": "Howard Lutnick grilles i ny Nvidia-høring: – Jeg nekter å sitte stille",
+   "quelle": "VG",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGQtTl94My02aldJZWF2UEZiZGJ1UjVHVEdFUkxsN3k3cEFILV9YTTZTTEtneHlHMW13TDQyemtKNWpCM3VkeVJfRDlSQnk1b0gtTU5udTlickRybWMzQk5HZzFVS0FxUGlKY0hXMVVMb0w1R3NxSVdRX0psdERQRklBLU5jc1JzaFNsNkxNWE4wdllFT19RbVp1bzFfVk5faDdQUlpINA?oc=5",
+   "datum": "2026-12-18T07:56:40+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Financial Times: – Fabrikkgulvet er AI-teknologiens neste frontlinje",
@@ -419,13 +467,6 @@
    "text": "En Cybercab fra Tesla krasjet alene i Round Rock på tirsdag, uten personer om bord og uten skadde. Politiet sier foreløpig at bilen tok unnvikende handling for å unngå en mulig kollisjon. Etter ulykken viste Teslas robotaxi-app «service blocked» for reiser til Round Rock og Leander. NHTSA sier de kjenner til ulykken og er i kontakt med selskapet."
   },
   {
-   "titel": "Kinesiske byer bruker roboter og kunstig intelligens i trafikkstyring.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS082blNNNENud3JKd2FQUUlBbnhFQ18zeWdEN3lTVDY1YncxOElzVE11QUtZVjBQZ3JEd24zTnBRWXhXTDJrazJFVlNxb05OcVBfUmxMd0lxZkdlUTB5b3ptZkUxb0F3djRNU05teml2U193TlJYX0Nvb3cxRjI2dVloNEpsNF8zX3g5eHJxRnNhSl9fTzZJ?oc=5",
-   "datum": "2026-12-17T16:11:44+00:00",
-   "thema": "Roboter"
-  },
-  {
    "titel": "Robotstøvsugeren kommer under sofaen. Hvor skal ladestasjonen stå?",
    "quelle": "Ekstra Bladet",
    "link": "https://ekstrabladet.dk/kommerciel/hjem-husholdning/robotstoevsuger-station-plads-lille-hjem-2027/",
@@ -453,13 +494,6 @@
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZGpTSGdLb1l5MFpXQ0xER3Jucm83THgwR29SSnk5cFp4NjJNUFQ0bG5JYWxYX3pnWWxBdmIwcDJ5dGtMWGo0ZHNTU3J2cjJYMkQ0bU1YdDBOakh0cDVXZ0FnWkwwbjhaVlVZd3Z3ZksxOXUyUks1VHV4RkJMaHdGMHR2RGtKM2FaeGY3SEZ2aFlTTG9iTllyZG5Bdw?oc=5",
    "datum": "2026-12-17T14:55:04+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Howard Lutnick grilles i ny Nvidia-høring: – Jeg nekter å sitte stille",
-   "quelle": "VG",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGQtTl94My02aldJZWF2UEZiZGJ1UjVHVEdFUkxsN3k3cEFILV9YTTZTTEtneHlHMW13TDQyemtKNWpCM3VkeVJfRDlSQnk1b0gtTU5udTlickRybWMzQk5HZzFVS0FxUGlKY0hXMVVMb0w1R3NxSVdRX0psdERQRklBLU5jc1JzaFNsNkxNWE4wdllFT19RbVp1bzFfVk5faDdQUlpINA?oc=5",
-   "datum": "2026-12-17T14:51:03+00:00",
    "thema": "Handel"
   },
   {
@@ -498,6 +532,13 @@
    "link": "https://politiken.dk/internationalt/art11103284/Lutnick-gav-de-andre-skylden-for-Nvidia-kaos",
    "datum": "2026-12-17T13:44:00+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "AI-agenter og roboter får sin egen «svarte boks»",
+   "quelle": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTU41Tl9TQUw4QmVLdDZqaEd4dkwzNnNuYmFXb0h1OVhTTWVXVmJBWEtXZEhMTWsyRXktVmNKLWVibE5IZEVFY1FBZUxtXzJiWHBDdTlJbFpyNDBBcHJiMFBobUROaDRYVlFyT1hGdVp0WXJ5MmN1VlNWYWNmVXdWM2otMFhJS1I1dFR1SDktTnI?oc=5",
+   "datum": "2026-12-17T13:39:29+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Nepal satser på «grønne» AI-sentre i fjellene.",
@@ -859,12 +900,12 @@
    "text": "Donald Trump og Xi Jinping diskuterte sikkerhetsregler for kunstig intelligens under en middag ved G20-toppmøtet i USA, ifølge et intervju med Reuters. Trump sier at han vil innføre regler hvis Xi gjør det. Han avviste et globalt regime for å regulere AI. Ifølge Xinhua ble landene enige om samarbeid om brikker, som Trump sier gjelder mindre avanserte brikker."
   },
   {
-   "titel": "Trump vurderer å følge Kinas linje i regler for kunstig intelligens",
+   "titel": "Trump og Xi drøftet regler for kunstig intelligens",
    "quelle": "Jyllands-Posten",
    "link": "https://jyllands-posten.dk/international/ECE19934741/trump-overvejer-at-foelge-kinas-kurs-omkring-airegler/",
    "datum": "2026-12-16T13:44:00+00:00",
    "thema": "Handel",
-   "text": "Donald Trump og Xi Jinping diskuterte regler for kunstig intelligens under en middag ved G20-toppmøtet i USA. Trump sier til Reuters at han vil innføre slike regler hvis Kina gjør det. Ifølge Xinhua ble landene enige om å samarbeide om brikker. Amerikanske myndigheter beskylder Nvidia-sjef Jensen Huang for kontakt med en mulig kinesisk agent, noe Kina avviser."
+   "text": "Donald Trump og Xi Jinping diskuterte sikkerhetsregler for kunstig intelligens under en middag ved G20-toppmøtet, ifølge Trump i et intervju med Reuters. Trump sier at han vil innføre slike regler hvis Kina gjør det. Ifølge Xinhua ble USA og Kina enige om å samarbeide om chips. Trump sier at det gjelder mindre avanserte brikker."
   },
   {
    "titel": "Datasentre kan havne bakerst i nettkøen og få egen effektavgift",
@@ -1205,9 +1246,9 @@
   },
   {
    "titel": "Miljøvernere og bønder saksøker Microsoft-datasenter i Frankrike",
-   "quelle": "Radio Haugaland",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWtYbG0wRWdqZnV1aGg5WnhmcGRkdjh6bXZ3VWJTZnZvMEFFOUxMT1ZjODh0VGVEcTFGbFIxMjlPYjRMU0J1ZmJvY2ZNME5qbXU4ZDF3N2gtX2szNTBVSThpdVRiVU1LWDVyX3prUzllLWl6aEZDanlPTEU0ZVhXU2wtQWEwNWdTUnBF?oc=5",
-   "datum": "2026-12-14T20:25:20+00:00",
+   "quelle": "adressa.no",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbVFVS0dReFYzZ2FLb1Q0LXF6Y2NlRkh6amI5Y0RnQ1pDNlRhZEIxbUROdUlzOHIyc2pFc25ub3IwTVpsVlNiZkNjSEpvMmZ5TW5tZkJuVlk1ejE0NFBWSEJWVkw0SDdDYkJnWEwzR3lWV1o2WHdWeDhGNWZpcE1lMWhON2VkdEMySmRlMDZEUzZDc2NlalVHa0Q2NzZxZ3lIUy1Ma0FpVkZNdDFwLWk0Qm83VjhhUVY5?oc=5",
+   "datum": "2026-12-14T19:57:42+00:00",
    "thema": "Datasentre"
   },
   {
@@ -1371,61 +1412,6 @@
    "quelle": "Nettavisen",
    "link": "https://www.msn.com/nb-no/nyheter/other/ki-forsker-inga-strÃ¼mke-frykter-usas-makt-i-norge-hadde-ikke-vart-i-en-uke/ar-AA2jsFE0",
    "datum": "2026-12-13T11:42:59+00:00",
-   "thema": "Norge"
-  },
-  {
-   "titel": "Tidligere ukrainsk forsvarsminister spår ny æra med robotsystemer i krigen",
-   "quelle": "Voennoe Delo",
-   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
-   "datum": "2026-12-13T10:01:00+00:00",
-   "thema": "Roboter",
-   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, sier at utbredt bruk av robotsystemer blir neste fase av krigen. Han mener fremtiden ligger i spesialiserte militære systemer, ikke humanoide roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert personelltapene med en tredjedel. Han oppfordrer vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å investere mer i forsvarssektoren."
-  },
-  {
-   "titel": "Tidligere ukrainsk forsvarsminister spår ny krigføring med robotsystemer",
-   "quelle": "Voennoe Delo",
-   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
-   "datum": "2026-12-13T10:01:00+00:00",
-   "thema": "Roboter",
-   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, sier til Politico at utbredt bruk av robotsystemer blir neste fase i krigen. Han mener framtiden ligger i spesialiserte systemer, ikke humanoide roboter. Ifølge ham har ubemannede logistikkplattformer redusert tap av personell med en tredjedel. Han oppfordrer vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å delta mer i militær innovasjon."
-  },
-  {
-   "titel": "Tidligere forsvarsminister i Ukraina spår ny krigføring med robotsystemer",
-   "quelle": "Voennoe Delo",
-   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
-   "datum": "2026-12-13T10:01:00+00:00",
-   "thema": "Roboter",
-   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, mener at masseutplassering av robotsystemer blir neste fase i krigen. Han sa til Politico at fremtiden ligger i spesialiserte militærsystemer, ikke menneskelignende roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert tap av personell med en tredjedel. Han oppfordret Microsoft, Google, Anthropic og OpenAI til å delta mer i militær teknologi."
-  },
-  {
-   "titel": "Tidligere ukrainsk forsvarsminister spår bred bruk av militære roboter i krigen",
-   "quelle": "Voennoe Delo",
-   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
-   "datum": "2026-12-13T10:01:00+00:00",
-   "thema": "Roboter",
-   "text": "Mikhail Fedorov, tidligere forsvarsminister i Ukraina, spår at robotsystemer vil bli tatt i bruk i stor skala i krigen. Han mener spesialiserte militære plattformer er viktigere enn menneskelignende roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert personelltapene med en tredjedel. Han oppfordret vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å delta mer i militær innovasjon."
-  },
-  {
-   "titel": "Tidligere ukrainsk forsvarsminister spår bred bruk av roboter i krigen",
-   "quelle": "Voennoe Delo",
-   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
-   "datum": "2026-12-13T10:01:00+00:00",
-   "thema": "Roboter",
-   "text": "Tidligere ukrainske forsvarsminister Mikhail Fedorov spår en bred bruk av robotsystemer i krigen i Ukraina. Ifølge ham ligger fremtiden i spesialiserte militære systemer, ikke menneskelignende roboter. Han hevder at ubemannede logistikkplattformer allerede har redusert personelltapene med en tredjedel. Fedorov oppfordret vestlige teknologiselskaper, blant dem Microsoft, Google, Anthropic og OpenAI, til å delta mer i militær innovasjon."
-  },
-  {
-   "titel": "Tidligere forsvarsminister spår utbredt bruk av roboter i krigen i Ukraina",
-   "quelle": "Voennoe Delo",
-   "link": "https://voennoedelo.com/en/posts/id23435-fedorov-predicts-the-rise-of-frankenstein-robots-in-ukraine",
-   "datum": "2026-12-13T10:01:00+00:00",
-   "thema": "Roboter",
-   "text": "Tidligere forsvarsminister Mikhail Fedorov i Ukraina tror robotsystemer blir utbredt i krigen. Han mener fremtiden ligger i spesialiserte systemer for militære oppdrag, ikke i menneskelignende roboter. Ifølge ham har ubemannede logistikkplattformer allerede redusert tapene av personell med en tredjedel. Han oppfordrer vestlige teknologiselskaper til å delta mer i militær innovasjon og øke investeringene."
-  },
-  {
-   "titel": "KI foreslo hvor flyktninger skulle bo – så fulgte forskerne dem i tre år",
-   "quelle": "Utrop",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CV2NWdy1sOTFvS2NUNkh2QWRIMEFrWXdDUWV0dU9tTHR5MTd4QjNRbFZwLXQ0aDBmOWdwa2RhZWF6b1Z0UW41UG1pUExxblViN1NTV0VIOA?oc=5",
-   "datum": "2026-12-13T09:39:19+00:00",
    "thema": "Norge"
   }
  ]
