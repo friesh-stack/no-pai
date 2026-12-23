@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:53:51.951908+00:00",
+ "aktualisiert": "2026-12-23T12:42:49.586192+00:00",
  "meldungen": [
   {
    "titel": "Her lærer 400 roboter å ta oppvasken – og deler erfaringene med hverandre",
@@ -31,12 +31,28 @@
    "text": "Det kinesiske selskapet Pony.ai vil ifølge selskapene ta robotaxier til Berlin sammen med den kroatiske operatøren Verne og Uber. Testingen skal starte tidlig i 2027. Berlins næringsetat ønsker en kommersiell tjeneste uten sjåfør innen utgangen av 2027. Verne har en nasjonal testtillatelse, men Tyskland har ennå ikke godkjent noen tjeneste for vanlig drift."
   },
   {
+   "titel": "Pony.ai vil teste robottaxier i Berlin fra 2027",
+   "quelle": "The Next Web",
+   "link": "https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027",
+   "datum": "2026-12-23T03:38:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Pony.ai, Verne og Uber planlegger å starte tester med robottaxier i Berlin tidlig i 2027, ifølge selskapene. Byens næringsdepartement har som mål en kommersiell tjeneste uten sjåfør innen utgangen av 2027. Selskapene har ikke oppgitt når betalte turer starter. Verne har en nasjonal testtillatelse for nivå 4 kjøring. Tyskland har gitt 104 testtillatelser, men ingen for vanlig drift."
+  },
+  {
    "titel": "Verne, Pony.ai og Uber planlegger robotaxier i Berlin fra 2027",
    "quelle": "El Periódico de la Energía",
    "link": "https://elperiodicodelaenergia.com/verne-pony-ai-y-uber-llevaran-sus-robotaxis-electricos-a-berlin-en-2027/",
    "datum": "2026-12-23T03:35:00+00:00",
    "thema": "Selvkjørende",
    "text": "Verne, Pony.ai og Uber vil innføre selvkjørende robotaxier i Berlin, ifølge selskapene. Ikke-kommersielle tester skal starte tidlig i 2027 i sentrum og senere utvides til andre områder. Verne skal drive flåten med Pony.ai sin teknologi, og turene kan bestilles i appene til Verne og Uber. Verne har fått et nivå 4-testtillatelse fra den tyske myndigheten KBA."
+  },
+  {
+   "titel": "Verne, Pony.ai og Uber planlegger robotaxier i Berlin fra 2027",
+   "quelle": "El Periódico de la Energía",
+   "link": "https://elperiodicodelaenergia.com/verne-pony-ai-y-uber-llevaran-sus-robotaxis-electricos-a-berlin-en-2027/",
+   "datum": "2026-12-23T03:35:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Verne, Pony.ai og Uber vil innføre robotaxier i Berlin. Ikke-kommersielle prøver skal starte tidlig i 2027 i bykjernen. Verne skal drifte flåten med Pony.ai sin teknologi, og turer kan bestilles i appene til Verne og Uber. Verne har fått testtillatelse fra KBA og har begynt å kartlegge gatene. Berlin er den tredje byen i samarbeidet etter Zagreb og Manchester."
   },
   {
    "titel": "Status for væskekjøling i AI-datasentre i 2026: Derfor er svaret hybrid, ikke full utrulling",
@@ -75,20 +91,20 @@
    "thema": "Roboter"
   },
   {
-   "titel": "New York Times: Nvidia-brikker funnet i iranske droner",
-   "quelle": "ABC Nyheter",
-   "link": "https://www.abcnyheter.no/nyheter/new-york-times-nvidia-brikker-funnet-i-iranske-droner/1771875",
-   "datum": "2026-12-22T22:57:00+00:00",
-   "thema": "Handel",
-   "text": "Nvidia-brikker er funnet i iranske droner som amerikansk etterretning har inspisert. New York Times melder at dronene ble avskåret i angrep på amerikanske styrker i Midtøsten. Blant utstyret er Jetson Thor-brikker med Blackwell-prosessorer. Amerikanske myndigheter har konkludert med at Iran fikk brikkene via mellommenn i Sørøst-Asia og Kina. Kongressen vedtok mandag restriksjoner på eksport av databrikker."
-  },
-  {
    "titel": "Pony.ai, Uber og Verne planlegger robotaxi-tjeneste i Berlin",
    "quelle": "China Daily",
    "link": "https://www.chinadaily.com.cn/a/202612/23/WS6b2baf39e4b03ebf851a40b9.html",
    "datum": "2026-12-22T21:23:00+00:00",
    "thema": "Selvkjørende",
    "text": "Det kinesiske selskapet Pony.ai har sammen med Uber og det europeiske mobilitetsselskapet Verne kunngjort planer om robotaxi-tjeneste i Berlin. Selskapene hevder at den syvende generasjonens robotaxi har fått en L4-testtillatelse fra den tyske myndigheten Kraftfahrt-Bundesamt, og at veitesting starter tidlig neste år. Tjenesten skal lanseres i 2027, og brukere kan bestille turer via Verne- og Uber-appene."
+  },
+  {
+   "titel": "Pony.ai utvider førerløs tjeneste til Tyskland",
+   "quelle": "China Daily",
+   "link": "https://www.chinadaily.com.cn/a/202612/23/WS6b2baf39e4b03ebf851a40b9.html",
+   "datum": "2026-12-22T21:23:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Pony.ai, Uber og Verne har kunngjort planer om å ta i bruk robotaxitjeneste i Berlin. Pony.ai sin syvende generasjon robotaxi har fått nivå 4-testtillatelse fra KBA, og veiprøver skal starte tidlig neste år. Ifølge Pony.ai er kartlegging av veier allerede i gang. Berlin blir det tredje europeiske markedet for de tre selskapene, etter Zagreb og Manchester."
   },
   {
    "titel": "Kveldens oppsummering: Chiprestriksjoner rammer halvlederaksjer, olje stiger",
@@ -133,6 +149,14 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Pony AI og Verne går inn i Tyskland med turer i Berlin sammen med Uber",
+   "quelle": "CnEVPost",
+   "link": "https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/",
+   "datum": "2026-12-22T16:16:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Pony AI, Verne og Uber vil lansere autonome mobilitetstjenester i Berlin, og ikke-kommersielle veiprøver skal starte tidlig i 2027. Verne har fått nasjonal testtillatelse for nivå 4 fra KBA, og kartleggingen av veiene i Berlin er i gang. Ifølge selskapene skal flåten kjøre med Pony AI sin teknologi, og turer kan bestilles i Verne- og Uber-appene."
+  },
+  {
    "titel": "Nvidia-brikker: – Funnet i iranske droner",
    "quelle": "Finansavisen",
    "link": "https://www.finansavisen.no/teknologi/2026/12/23/8405930/new-york-times-nvidia-brikker-funnet-i-iranske-droner",
@@ -155,19 +179,19 @@
    "text": "Meningsteksten i Universitetsavisa hevder at verdens rikeste teknologiselskaper selger en fortelling om at AI vil ta over verden. Ifølge skribenten leder dette oppmerksomheten bort fra reelle utfordringer, som tap av kritisk tenkning, overvåking og naturødeleggelse. Palantir nevnes som et selskap som tjener på å beskrive seg selv som ondskapsfullt. Skribenten omtaler advarslene fra AI-selskapene som en dommedagsfortelling."
   },
   {
-   "titel": "Spår historisk AI-boom: –⁠ Den største av dem alle",
-   "quelle": "E24",
-   "link": "https://e24.no/boers-og-finans/i/ARljAj/spaar-historisk-ai-boom-den-stoerste-av-dem-alle",
-   "datum": "2026-12-22T14:12:00+00:00",
-   "thema": "Datasentre"
-  },
-  {
    "titel": "AI-nedtur på Wall Street: –⁠ Kan være slutten på julerallyet",
    "quelle": "E24",
    "link": "https://e24.no/boers-og-finans/i/JnEw57/ai-nedtur-paa-wall-street",
    "datum": "2026-12-22T14:12:00+00:00",
    "thema": "Handel",
    "text": "Flere AI-aksjer falt tirsdag, og Nasdaq-indeksen falt for første gang på fem dager. Fallet ble knyttet til forventninger om strengere eksportregler for databrikker til Kina. En analytiker i banken J. Safra Sarasin mener markedet nå går mot mindre sykliske selskaper. Mandag sendte Representantenes hus forslag om å begrense Kinas tilgang til AI-brikker til president Donald Trump."
+  },
+  {
+   "titel": "Spår historisk AI-boom: –⁠ Den største av dem alle",
+   "quelle": "E24",
+   "link": "https://e24.no/boers-og-finans/i/ARljAj/spaar-historisk-ai-boom-den-stoerste-av-dem-alle",
+   "datum": "2026-12-22T14:12:00+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Ocean-Power ser økt interesse for gassdrevne datasentre",
@@ -182,6 +206,13 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmxwdDJOd2g3cnZtc25lazd2bktNeUR5c1J1bmpXNVYySUtHY2V5VGhIdExHaVdzaWFOaVVfUHVINHVuZlR6Q2haMDhURXd3cjZvbmZ0RzlDRlF4d2h6czZXTjVuLU9rV1BZUmRXdllodlFOUWxueG9hblJ1aXI0d1dySHotSU5HcExlVnpHaDZjUUZBNDZHeTNpRUJJclZrU3dNeEJfWFQzUnVEQzJxb1ptcUZfcXZjaDR3Ui13?oc=5",
    "datum": "2026-12-22T13:07:17+00:00",
    "thema": "Norge"
+  },
+  {
+   "titel": "Kina kaller amerikanske eksportrestriksjoner for brikker «alvorlige».",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUVGb2lMc1hQemVkUjVHRXI1UmVaMDFac3c0dzlnVVpyQVdsZmhENy14WEh2d1R6TnFUM1V1RkJvalpOSmVkNFdRM28wMVdrTlhleXNwdlNNTHJHNTNIN05fOU5aWGJLeXo3aENSeWFuVDFVX2tzWDc1Ni1wX3FpelBIOVl4TW1BOEtLR2dkZw?oc=5",
+   "datum": "2026-12-22T13:02:39+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Advarer mot KI til julehandelen: Dikter opp butikker og bommer på trendene",
@@ -205,6 +236,13 @@
    "thema": "Datasentre"
   },
   {
+   "titel": "Uro hos Nvidia: Minoritetsaksjonærer krever retten til enkelt å avskjedige styret.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMjFtWWQwSHZfQ0dPMXlYd1pwSHhsMG0xZkY5RWZMTWJJNjFZV180ZGhMcnI5WVpOQkx3X1ZtbTVLWXFBblBxOGc1VW9LWTJrS1UyWmhSNFVJNk1pNXhDdGRXLXdWNXZUQnBXcVd2Y1RZZFRmdTUzdXlCbWtqSzdEVHQtYzJUenFreHdlUUxCUQ?oc=5",
+   "datum": "2026-12-22T08:26:55+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Kina avduker superrobot som skal spille badminton mot verdensstjerner: Hva var resultatene?",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1hROWZJd2E3M2F4Q3gwRjVXSVBBWHNUR0FKdk00eUFFTGJGLTRfSUVkcHpEMk5SUTA0ZmctdGp2WXVRSHd1TWtVMU5JUTlkb1RwUjBISHRlWEFwaTc0ZDdKVmhOR0tfU19KYnFBMTR4TEFBX0pEVzI4OExSeUlhUXJObDJERzgwZ3U5UUhDS1A3SHVlWnBTdDVwdGNkemFxOXFKU2ZaOVl3RTlpVTlIanJhWHU1QQ?oc=5",
@@ -216,6 +254,13 @@
    "quelle": "TechWatch",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16Ump5ZTVGc0hwck5DLThZT29PWS16dmR6U3MtVjdrODREa2ZFUUZRZ1RFQXI4SGRxQmo5SnRZSFViNE5uOHg3WnlqWjNrWkJ1T2NMbjM4T3VkcnZwOHpZZTJMaXJSb1Iy?oc=5",
    "datum": "2026-12-22T06:31:57+00:00",
+   "thema": "Datasentre"
+  },
+  {
+   "titel": "Har solgt biler i over 30 år, nå ser han på muligheter for datasenter",
+   "quelle": "Avisa Nordland",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc3JxQV9NS0VJY3paSVFwUy1FMGtUTFE4bmFqbk5BUnB4SUZ3T1otQ0RTb2p5emVWYnVuTGFld1N2SHVmVTdoN3hQUVlTaWl2czR3UVVYOGExYmJFajBHMjFPWFlfMGhyZW9DREVZMVZUTm1SOWNQZWxFbmlPZjJCS2pJaG5HV1BGT3BUNG9NdkJIeGpHaDRPMkZQN3pLcXlZ?oc=5",
+   "datum": "2026-12-22T06:20:34+00:00",
    "thema": "Datasentre"
   },
   {
@@ -273,6 +318,14 @@
    "text": "Representantenes hus i USA har enstemmig vedtatt, med 331 mot 0 stemmer, lovgivning som begrenser eksport av avanserte databrikker til Kina. Restriksjonene var tidligere vedtatt av Senatet og må nå godkjennes av president Donald Trump. Lovverket gjelder også andre land av bekymring. EU-kommisjonen sier den er klar til å svare, mens nære partnere som EU også kan bli rammet."
   },
   {
+   "titel": "USA vedtar strengere eksportkontroll med mikrochips, Kina varsler svar",
+   "quelle": "Berlingske",
+   "link": "https://www.berlingske.dk/internationalt/kina-varsler-modsvar-efter-amerikansk-eksportkontrol-med-mikrochips",
+   "datum": "2026-12-21T21:57:00+00:00",
+   "thema": "Handel",
+   "text": "Den amerikanske kongressen har vedtatt lovgivning som strammer kontrollen med eksport av avanserte mikrochips, som er viktige for kunstig intelligens. Loven gir kongressen større makt over eksporten og krever at selskaper sporer chipsene for å hindre smugling. USAs allierte skal begrense salg av utstyr til chipproduksjon til Kina. Kina varsler et resolutt svar dersom loven gjennomføres."
+  },
+  {
    "titel": "Maximo Robotics sier at solrobotene håndterer over 600 moduler på de beste dagene",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2R2bEVndjBlTjQtUmZ3V0ozNlp3Si1lMGUtQkt4QkV4aU9pRVpsZGt0TzZkZmhvMmRlcTdZSWtIZDRtbEtUQlFQdzl1Zk16bFZGNXpTdV9KcXVmSGVnWElhYVNCcGcyVmpZRE5DdWV4dHFqNDVDTk12Mm9IS1UwbEZsQWRLU0UzU0toSTFSeW96Z2tC?oc=5",
@@ -295,19 +348,20 @@
    "thema": "Norge"
   },
   {
-   "titel": "Stillingsannonsene eser ut i lengde – språkkonsulent og Finn tror årsaken er KI (+)",
-   "quelle": "Dagens Næringsliv | DN",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONWJaaG5aT1lBRlpPNllLTm9DN2RETjdHTkltbk4yeHVpdkEyS2JPNHhWbmNRU0xHTEdCT1BHVWlKUlZKYU5KM3kycnVGczVuVnJwTzFnVkhtZHRtcnFZR3NTcmpTbmdVNnN2bkhEeFJMT0s4TGVuM3djb2NTM2JaQzNqdGpzTks3Y2RFRFNtRmxGc2hpTTd0c2RjeFpiVHRjel91OHlMcHY0OUZKQzhUX0hKZlVLZVk3SnVkZHBRLXpLMXhVQzJTRC04S0MzNm5lLW1QNWJPeWJod2FJUDY5aVdydExuOGhMd2xpcA?oc=5",
-   "datum": "2026-12-21T18:49:00+00:00",
-   "thema": "Norge"
-  },
-  {
    "titel": "De som har kortest vei til en beslutning, kommer først i køen",
    "quelle": "byggfaktanyheter.no",
    "link": "https://byggfaktanyheter.no/de-som-har-kortest-vei-til-en-beslutning-kommer-forst-i-koen/",
    "datum": "2026-12-21T16:00:00+00:00",
    "thema": "Datasentre",
    "text": "Sverre Gotaas, rådsleder i Teknologirådet, mener dagens ordning for fordeling av kraft bør utfordres. Ifølge Teknologirådets analyse er rundt 90 prosent av datasenterkapasiteten i Norge utenlandsk eid. Datasentrene brukte 3,3 terawattimer i 2025, og Statkraft har anslått at forbruket kan øke opptil 34 terawattimer innen 2050. Han mener nettilknytning bør vurderes etter samfunnsnytte."
+  },
+  {
+   "titel": "Tesla begynner levering av selvkjørende Cybercab til første kunde",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
+   "datum": "2026-12-21T16:00:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Tesla planlegger å levere den første Cybercab til en kunde, ifølge lederen av en Tesla-eierklubb i Austin. Han sier selskapet varslet ham før jul om en overlevering 23. desember. Bilen skal kjøre selv til en privat leveringsadresse. Cybercab har kjørt autonomt i Austin, Dallas og Miami, som del av Teslas robotaxi-flåte. Eiere må være til stede under bruk, og Tesla kan kjøpe bilen tilbake når som helst."
   },
   {
    "titel": "EU kritiske til USAs databrikke-innstramming",
@@ -421,6 +475,13 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1WkpzUG9DSnlNbWVGY3BXdm01b1FkU2NUbHh4RlY4R2NjYm1RaWNMRDBQTFhqT1hOd1BBMWhYSXJNM0RVS2lRQldseDBtTHZ1a00zclgybFdwNlY0Z3RORHM3ZTAxck5PR1ZVYVd5UHp6RTIzSXVfOVJkUUU?oc=5",
    "datum": "2026-12-21T06:16:10+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "Ulykke hos Nscale: Deler av datasenter raste sammen",
+   "quelle": "Finansavisen",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRngxaUxNWUtOd0U0bzgxNWI2MDNPeGN0TWFFYzBZOHkzelM2aXZfaW5Rdjk1elhqZl9WM01BMzBGWWZWU1JZUlFEOVJNd3hMYjF6d28yMHAwb05LTF9yLTdDZEN6el9QTlhhWHFWcURtSkxzX2hkd2o3ZXBITTJibmlTNDBGRjVEQkVpOE12bGxmdEFKaVdTZVU0ZFo4ejhRZlByQlpTUEdBS1U?oc=5",
+   "datum": "2026-12-21T06:02:34+00:00",
+   "thema": "Norge"
   },
   {
    "titel": "Kia skal vise bytbare bilkropper og robotikk på CES 2027",
@@ -956,13 +1017,6 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDVtektSSUMwZG9fRnlPV1pRVlZ1dlRGTmVNZEZIc2E0QzZ6ZEQ4eHZ3MUFzSTVxcjZydFA5N2ZHNG1zUHZMNWU4Yk56NE9KakZOYjFRUHZpbmVDR1VQQ0trd2pMUHZyQmIwdXMzM2xMbHZSTmJDRlB2TVZwb2VNZWhPdE00NWVzSjU5Vg?oc=5",
    "datum": "2026-12-18T06:37:31+00:00",
    "thema": "Roboter"
-  },
-  {
-   "titel": "Tilmeld dig vores nyhedsbrev",
-   "quelle": "TechRadar",
-   "link": "https://global.techradar.com/da-dk/home/robot-vacuums/roborock-holder-juleudsalg-spar-op-til-4-800-kroner-pa-to-robotstovsugere",
-   "datum": "2026-12-18T05:37:00+00:00",
-   "thema": "Omsorg og hjem"
   },
   {
    "titel": "SNU og LG Electronics planlegger et felles forskningssenter for fysisk KI",
