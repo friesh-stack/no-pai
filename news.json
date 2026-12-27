@@ -1,6 +1,27 @@
 {
- "aktualisiert": "2026-12-27T12:08:55.422416+00:00",
+ "aktualisiert": "2026-12-27T21:50:53.196127+00:00",
  "meldungen": [
+  {
+   "titel": "50 roboter blir salgsassistenter i Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV0NqY1pnMTN5aWpLcXB5S29hcm14X2FGQWRkZTRTb0docDY3bGd4OGdDa0JvN2pab0VTM21rU3JIM3hfYUpxRXYyTjJiREdTb2MwbU1lUEZKVmFKQks0OXN3NmRRNkFDY0FVaW9HNTN2SVJtX2R0Nm9rZXh5eWNwdTJGTW0?oc=5",
+   "datum": "2026-12-27T18:13:51+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "VinRobotics har sin første kunde, VinFast, med to kontrakter for roboter og AI verdt 52 ​​milliarder VND.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUlRYZEg0RWJqX091Vk5vM3V6VUg4ek5WbnhEbDBBZno3Y1dqSjU2bTUwT0NHUThqSGNaN1RxRGFWMUdlSVVkTjJZVHdzY3JFcXZOcnRCV1J5VzBNZFFUZHY5MVJqcnZTLWtDQkw3UnR1WVJWZkt5SnBkMVFHai1jSlVKd1QyOXRCOWRtNXRpWkI5ajdXTDVYLUF6b2NfUmxzRVVWNmJhdlJwZDV5Wl9LaEVRYmVoXzAwWEgw?oc=5",
+   "datum": "2026-12-27T17:41:41+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Datasentre vil produsere egen strøm med norsk gass",
+   "quelle": "inyheter.no",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbWZKQXhHWk1iMzh1SzZLRld1VTh4bDdWbXJFNHJnMnJROGFsaWFKWklZZkotN1pnU093aGdMVlJOSFhiRjlIUW1GMG5TWUtlZldxU2k3bVVLLURZNm1DUnB6RmI3dEV1dHlNQ2cwMnJHMzRHbU83cWJVYkszUXZ4bnNHSkZleG5Samc?oc=5",
+   "datum": "2026-12-27T13:46:24+00:00",
+   "thema": "Norge"
+  },
   {
    "titel": "Kawasaki-sjefen: Humanoide roboter er nesten meningsløse på fabrikken",
    "quelle": "Martin Cid Magazine",
@@ -9,11 +30,27 @@
    "thema": "Norge"
   },
   {
+   "titel": "Tesla Cybercab-eier viser bilen som kjører alene for å lade",
+   "quelle": "TESLARATI",
+   "link": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
+   "datum": "2026-12-27T10:39:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "En privat eier av en Tesla Cybercab delte en video som viser at bilen kjører alene for å lade, mens eieren går tur med hunden. Eieren sier at bilen lader ved nærmeste Supercharger, bemannet av Tesla-ansatte. Elon Musk har tidligere beskrevet en delt flåte der eiere kan tjene penger på bilene sine, men privateide Cybercabs tjener ikke penger ennå."
+  },
+  {
    "titel": "Datasenter vil bygge eget gasskraftverk: – Vi har be­ta­lings­vil­li­ge kun­der",
    "quelle": "NRK",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRweUtQVENqeE9KS1l2eWpLNWluNDNiYTllTjMtSTVvV3FYakNvWEJwM3g2NmR0N053UXQ5aEVZQjkycDlzbGt6dVRxUmFIRWNOd3pJT1pKT3U1eWZOX1pQVmtUOC12Sk1hanNCMkFsSWJLYlpyZ040bXJJUHJyVzNVWHpTZDBibzFCQmZLYTVJTFBENm8wZURQaUxzQ3hKWFlNUGRweWpCUQ?oc=5",
    "datum": "2026-12-27T10:38:32+00:00",
    "thema": "Norge"
+  },
+  {
+   "titel": "Brian Wang spår store vekst for Tesla og SpaceX i 2027",
+   "quelle": "NextBigFuture",
+   "link": "https://www.nextbigfuture.com/2026/12/2027-will-be-critical-changes-for-ai-spacex-and-tesla.html",
+   "datum": "2026-12-27T10:29:00+00:00",
+   "thema": "Selvkjørende",
+   "text": "Brian Wang, en futurist og bloggeren bak NextBigFuture, har kommet med over ti spådommer for desember 2027. Han spår at Teslas robotaxi-flåte vokser fra rundt 3500 i dag til 150 000 biler, og at SpaceX får cirka 19,2 GW AI-beregningskraft. Han anslår SpaceX-inntekter på 343 milliarder dollar for 2027, mot 100 milliarder dollar i Wall Street-prognosen."
   },
   {
    "titel": "Bislab bruker kunstig intelligens for å korte ned behandlingen av boliglån",
@@ -30,11 +67,26 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Roboten gjekk til angrep på kjærasten: Videoen har gått verda rundt",
-   "quelle": "Firda",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa3NhWm1rSVdCNm5FM21mUFNIdFdrSDZrNkhKOVZVcGJsTlZaSDVEeDNWNVAtWGZFT3VBWm50bmhOYnZJTUgtWjhybkhHLXVVYjhOZU1jaFZEOG9uVXZfbHF6UzNPQ2JOa24tRk82OEtpbE9uZV91NmpyVEkzS1g4Qmc1amNYSzhvTFhNdTdtbEVWVmhOZkJqelV5OWViczdzQUlER0IydVU?oc=5",
-   "datum": "2026-12-27T06:31:06+00:00",
+   "titel": "Norsk robotangrep sett av millioner",
+   "quelle": "Nettavisen",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiT29jR24td3VJTTdhMlRBRENnSjYzbmpTSExCZk1TQjh6b1pHMTlSSEh1RVBXZG9hUVVES2p5ZFNxSTVkYm94MVNvZEJVeXFJUmo1UlNoREd3Q1B0QlhXbldIWXJBbU82aFhGYWYzRDdiSkU?oc=5",
+   "datum": "2026-12-27T10:04:33+00:00",
    "thema": "Norge"
+  },
+  {
+   "titel": "Amazon-robot Sprout velter under demo, massemarkedet er år unna",
+   "quelle": "Hoodline",
+   "link": "https://hoodline.com/2026/12/amazon-s-50-000-robot-sprout-still-topples-over-mid-demo-mass-market-years-away/",
+   "datum": "2026-12-27T08:51:00+00:00",
+   "thema": "Roboter",
+   "text": "Amazon tester den humanoide roboten Sprout gjennom Fauna Robotics, som selskapet kjøpte i mars. Før oppkjøpet ble roboten solgt for 50 000 dollar. Den kan klatre trapper, ta tak i gjenstander og danse, men velte flere ganger under en Bloomberg-demonstrasjon da motorene ble overopphetet. Fauna-medgrunnlegger og administrerende direktør Rob Cochran sier at masseadopsjon i hjemmene fortsatt er år unna."
+  },
+  {
+   "titel": "Snuser på muligheten for datasenter i Bardu",
+   "quelle": "Folkebladet",
+   "link": "https://www.folkebladet.no/nyheter/n/9BE1QW/snuser-paa-muligheten-for-datasenter-i-bardu",
+   "datum": "2026-12-27T04:42:00+00:00",
+   "thema": "Datasentre"
   },
   {
    "titel": "Forskjellen mellom selvkjørende og autonome biler",
@@ -61,17 +113,17 @@
    "text": "CPUC, et tilsynsorgan i California, foreslår en bot på 2,5 millioner dollar mot Waymo, et selskap i Alphabet som driver selvkjørende robotdrosjer. Undersøkelsen fant 387 påståtte tilfeller der mindreårige ble fraktet uten voksen ledsager mellom august 2023 og juli 2025. Waymo sier at selskapet er uenig og vil be om høring. Forslaget må godkjennes av kommisjonærene før det blir gjeldende."
   },
   {
-   "titel": "Fjell-Ljom - Lokalavisa for Røros og Holtålen",
-   "quelle": "Fjell-Ljom",
-   "link": "https://www.fjell-ljom.no/",
-   "datum": "2026-12-27T01:20:00+00:00",
-   "thema": "Omsorg og hjem"
-  },
-  {
    "titel": "EY-sjefen: –⁠ Vi kommer til å ansette noen færre",
    "quelle": "E24",
    "link": "https://e24.no/naeringsliv/i/GPQOeq/ey-sjefen-vi-kommer-til-aa-ansette-noen-faerre",
    "datum": "2026-12-26T23:22:00+00:00",
+   "thema": "Norge"
+  },
+  {
+   "titel": "Karateroboten gjekk verda rundt",
+   "quelle": "NRK",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1Q3BGaWpfY2plQW82TkhZYzl1bDRCdHFuZGJqNGRBLVl0V0V4QllyNndIQWQySWkzTkEtdzNqaERjaDhlQkdBZW84V1A5RVRkZEduMmpLRkRRa1VEcWRneHl3djl6VnpYM1ZPOFJ3YlY0X2g3aGc?oc=5",
+   "datum": "2026-12-26T19:09:44+00:00",
    "thema": "Norge"
   },
   {
@@ -86,9 +138,9 @@
    "titel": "Kina varsler mottiltak mot USAs brikkelov",
    "quelle": "E24",
    "link": "https://e24.no/internasjonal-oekonomi/i/JnE8Eb/kina-varsler-mottiltak-mot-usas-brikkelov",
-   "datum": "2026-12-26T13:28:00+00:00",
+   "datum": "2026-12-26T13:39:00+00:00",
    "thema": "Handel",
-   "text": "Kinas handelsdepartement advarer om at amerikanske regler for eksport av databrikker kan utløse store forstyrrelser i internasjonale forsyningskjeder. Lovpakken, som USAs president har sagt han vil undertegne, krever strengere eksporttillatelser, sporing av brikkenes plassering og mer kontroll med produksjonsutstyr. Teknologianalytiker Dan Ives anslår at 15 til 20 prosent av Nvidias brikkesalg kan bli berørt i verste fall."
+   "text": "Kina har varslet mottiltak etter at USAs kongress vedtok strengere kontroll med eksport av databrikker. Reglene gir strengere eksportkrav, sporing av brikkenes plassering og mer kontroll med utstyr. BBC melder at USAs president vil undertegne lovpakken. Kinas handelsdepartement hevder at lovgivningen vil skape forstyrrelser i forsyningskjedene. Dan Ives anslår at 15 til 20 prosent av Nvidias brikkesalg kan bli berørt."
   },
   {
    "titel": "VinMotions MiniMotion-robot gjennomgår utendørstesting: den hopper, saltoer og kommer seg på beina igjen etter å ha blitt sparket.",
@@ -119,11 +171,12 @@
    "thema": "Selvkjørende"
   },
   {
-   "titel": "Hva skal den første AI-roboten «kvinnelige politibetjenten» i Ninh Binh gjøre?",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOTNDNGE0a1lJN0h5ald0SVhZTFNCX1pKTVpJaFVZTi15TlpXdHJQTzBzUWRGT09USWpueDNJbkphbmVvSkdnQS1PNmFEdW9wc2x6d0ZlRERsUzdXZUFkVEtleHU3Ml9vWDNvb2NXX2FrMVpSUzBLMlFKdm1vTl9ValI3SzdPZEpGWEVqWWJiVk1RV2tMVzU2cg?oc=5",
-   "datum": "2026-12-26T02:16:11+00:00",
-   "thema": "Roboter"
+   "titel": "Meningsinnlegg: Humanoide roboter kan endre idretten",
+   "quelle": "The Globe and Mail",
+   "link": "https://www.theglobeandmail.com/sports/article-robots-set-to-change-trajectory-of-sports/",
+   "datum": "2026-12-26T04:59:00+00:00",
+   "thema": "Roboter",
+   "text": "Et meningsinnlegg i The Globe and Mail mener at World Humanoid Robot Games i Kina kan bli starten på slutten for idretten. En robot løp 100 meter på 8,64 sekunder. Skribenten påpeker at menn brukte et århundre på å forbedre verdensrekorden med ett sekund, mens robotene brukte noen måneder."
   },
   {
    "titel": "Japan fjerner krav om ratt for selvkjørende biler, men Cybercab er ikke godkjent",
@@ -163,6 +216,14 @@
    "datum": "2026-12-25T21:23:00+00:00",
    "thema": "Roboter",
    "text": "Det sørkoreanske selskapet KNR Systems har vist frem en humanoid robot på to tonn som kan løfte opptil 600 kilo. Roboten er 2,9 meter høy og ble presentert 23. desember. Ifølge selskapet kan hendene håndtere et hønseegg uten å knekke skallet. Robotens hydrauliske ben er testet, mens overkroppen fortsatt utvikles. Roboten skal brukes i skipsbygging, stålproduksjon, kjernekraft og militære oppgaver."
+  },
+  {
+   "titel": "Sørkoreansk selskap viser frem robot som kan løfte 600 kilo",
+   "quelle": "Voennoe Delo",
+   "link": "https://voennoedelo.com/en/posts/id23969-south-korea-unveils-heavy-lifting-super-humanoid-robot",
+   "datum": "2026-12-25T21:23:00+00:00",
+   "thema": "Roboter",
+   "text": "KNR Systems fra Sør-Korea har presentert Super Humanoid, en robot på to tonn. Ifølge selskapet kan den løfte 600 kilo og er 2,9 meter høy. Robotens hender kan ifølge selskapet generere opptil 300 kgf grepskraft. Roboten er tenkt brukt i skipsbygging, stålproduksjon, kjernekraftanlegg og militære formål. Den styres først på avstand, og en førerkabin er planlagt senere."
   },
   {
    "titel": "Vil dere ha fem millioner norske KI-brukere? Da må dere være med på å bygge kraftverkene våre",
@@ -228,13 +289,6 @@
    "thema": "Norge"
   },
   {
-   "titel": "Trump bekrefter at han ikke vil nedlegge veto mot lovforslaget om å stramme inn kontrollen på eksport av chips.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkdkaEViMG9QYnpmX2s2bThkTm1uUVI2LTN1R3RjRGhxVUdIWTZORWZydlFxX2FVa3V6dUxrdGVJN0ZGdTZiOTRkYVhjYkYycmJhRGE3b2hrVF90YldsTTk1d0c5enZFck43eXQ2cDQ3eVp0M2hwalh3WkVrNFk1WXFuLUNzRlRkaWU1N0lCem9aYVdzUjZ2X0EyYjB3dklVYzFn?oc=5",
-   "datum": "2026-12-25T06:53:38+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Trump vil signere eksportkontroll for KI-brikker til Kina",
    "quelle": "Geopolitika.no",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3g5VXNKeXROWkdoNGNXdmFFdnliYmVGT0hmejhZRm1jcG00OTMzemZoWmYwbzhMRFVGdU5lZG5SMmVJZE1SbUVEZnR2N0k2cWZqb0k0dDhTMGN6NmFHVllyMUI2cTZDQWRSbXgxUG1DODJTb0p0RXlGQUpmMUl4bThhR2hIR1Qy?oc=5",
@@ -292,6 +346,13 @@
    "datum": "2026-12-25T00:21:00+00:00",
    "thema": "Selvkjørende",
    "text": "Tesla har registrert 416 nye Cybercab-biler i Texas på én dag, mer enn i hele september. Ifølge RobotaxiRadar økte bestanden i Texas fra 1712 til 2128. I Dallas ble 60 til 80 av bilene sett samlet på en åpen parkeringsplass i sentrum. Tesla har ikke oppgitt bruksområdet. Ventetiden i Dallas har økt til 8 til 10 minutter."
+  },
+  {
+   "titel": "Trump om databrikker:Vil ikke legge ned veto mot eksportrestriksjoner",
+   "quelle": "Finansavisen",
+   "link": "https://www.finansavisen.no/politikk/2026/12/25/8406268/trump-om-databrikker-vil-ikke-legge-ned-veto-mot-eksportrestriksjoner",
+   "datum": "2026-12-24T23:48:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Hochul signerer lov som krever at hyperskala-datasentre bidrar til lokalsamfunn",
@@ -359,6 +420,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Hva er spesielt med den første AI-roboten «kvinnelige politibetjenten» i Ninh Binh?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVUVmSjlJaGlWaDJOMWp1bWVoeHJfd05tbWFNdnlLcW96UWZMSS1uX0xiaDFjWXVkb1NuVFVSX2dQWmtid1pMVWc5V0JaaXhzWGxxQVhZeTZ3QzdYSjVxdkM3eEY2NURyUUhnZmpKSkVwcGdkSDFVQ0ozZVF5alVVX3pUYXNsQkRZNkE?oc=5",
+   "datum": "2026-12-24T07:40:30+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Investering i AI-datasentre:",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0TjBtelRKTHNNV0IzaFgzRW5FdWpRUmE4dFhhZ1VvUm1hblJVWTV1YXlhTGRnRWFFdS1XVmdHa2tTTml4enZyZkQ3YUJSVjJ0UXViSFF3MEdFYmx2RjRfcnhLRQ?oc=5",
@@ -410,6 +478,14 @@
    "datum": "2026-12-24T02:21:00+00:00",
    "thema": "Omsorg og hjem",
    "text": "Den kinesiske handelsgiganten JD.com har besluttet å investere i robotprodusenten Dreame, ifølge The Paper. JD.com tok i november kontroll over Ceconomy, som eier MediaMarkt og Saturn. Ifølge analysefirmaet IDC leverte Dreame cirka 4,2 millioner robotstøvsugere i de første ni månedene av 2026. Fra andre til tredje kvartal falt leveransene med 41,8 prosent. Dreame trekker seg fra CES 2027."
+  },
+  {
+   "titel": "JD.com vil investere i økonomisk presset Dreame",
+   "quelle": "recordere",
+   "link": "https://www.recordere.dk/2026/12/mediamarkt-ejer-vil-redde-kriseramte-dreame/",
+   "datum": "2026-12-24T02:21:00+00:00",
+   "thema": "Omsorg og hjem",
+   "text": "Robotprodusenten Dreame har økonomiske vanskeligheter. Ifølge The Paper har nettbutikkgiganten JD.com besluttet å investere i selskapet. JD.com tok i november kontrollen over Ceconomy, som eier MediaMarkt og Saturn. Ifølge IDC leverte Dreame cirka 4,2 millioner robotstøvsugere i de første ni månedene av 2026. Leveransene falt likevel 41,8 prosent fra andre til tredje kvartal."
   },
   {
    "titel": "GRAIL-rapport oppfordrer Europa til å skalere banebrytende robotikk utover pilotprosjekter",
@@ -825,6 +901,14 @@
    "text": "Tesla planlegger å levere den første Cybercab til en kunde, ifølge lederen av en Tesla-eierklubb i Austin. Han sier selskapet varslet ham før jul om en overlevering 23. desember. Bilen skal kjøre selv til en privat leveringsadresse. Cybercab har kjørt autonomt i Austin, Dallas og Miami, som del av Teslas robotaxi-flåte. Eiere må være til stede under bruk, og Tesla kan kjøpe bilen tilbake når som helst."
   },
   {
+   "titel": "USA-kongressen vedtar lov som strammer eksportkontrollen med brikker til Kina",
+   "quelle": "Dagbladet Information",
+   "link": "https://www.information.dk/udland/2026/12/kongressen-erobrer-myndighed-trump-kan-udloese-ny-handelskrig-kina",
+   "datum": "2026-12-21T16:00:00+00:00",
+   "thema": "Handel",
+   "text": "USA og Kina har blitt enige om å forlenge en pause i handelskonflikten med et halvt år. Den amerikanske kongressen har vedtatt en lov som strammer kontrollen med eksport av databrikker til Kina. Loven styrker også lovgivernes innflytelse over handelspolitikken på presidentens bekostning. Trumps regjering har fått kritikk for å la Nvidia selge sine mest avanserte brikker."
+  },
+  {
    "titel": "Asylon sikrer over 30 millioner dollar for å utvide robotbaserte inspeksjoner av militære fly",
    "quelle": "Securities.io",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEZsbTRWeTZoOHdONjFxc3BPc0o5NERIdnY0bnZ3XzQ0UFFEbW8zZmt4dkx5LVdCcHB5T2tlQ0ZIbmc5Q2YyYjRqeGJxR1RGUGZ0MU9rOGhUV2JVWWFoeS1XTW1kMmRwTTZRZ1VPU0NVMnR4bTRaOFN3bUgxTi1MSUd1bzg4TG5VcEdsWGxfenplMlVWQUw4dlkwdUZIVlFm?oc=5",
@@ -981,78 +1065,6 @@
    "datum": "2026-12-21T01:18:00+00:00",
    "thema": "Handel",
    "text": "Kina sier at landet vil ta kraftige grep etter at USAs senat godkjente tre lovforslag om strengere eksportrestriksjoner for databrikker. Utenriksdepartementets talsperson Guo Jiakun sa at Kina vil verne suverenitet og sikkerhet. Lovforslagene må først vedtas i Representantenes hus og har støtte i begge partier. Talsmannen ber USA slutte å bruke økonomi og handel som våpen."
-  },
-  {
-   "titel": "FT: Delvis kollaps på Nscale-datasenter",
-   "quelle": "Dagens Næringsliv | DN",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnl0dFB3ZmZCV2Vuai02Qk5rTDdTeDQwaDRudUlEdXBEM09PMGs1Q0tqOGllTTRXa0Y5OTFmZjdYZk16Zzl1dEIwUG40Q3FrNzJFamhYRE5LNXlESzhhVWFPQ3BtVkUtUWpwRHM0cjcwWVRUVC1pcElNSmFWWFVtWC1UTTA4bUlvODF1N0JsVXNSemFyVzJPZUVmQmJQd1RGMzJUeQ?oc=5",
-   "datum": "2026-12-20T20:53:00+00:00",
-   "thema": "Norge"
-  },
-  {
-   "titel": "Robot-oppstartsbedrift ønsker å forbedre amerikanske fabrikker ved hjelp av data fra Vietnam.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjdadWtQaUVHTDJYSld4bEhUckJuOE9mbUowTDg1dnFNOElwbUZUdEJMY2Fva211UVd1blY5UW1ZbXlxdF9zT3laeHNaWlVsdWxLaElHNDRTcHBDOV93eElCbkpIUVVsSklkTGtQcTlrSTN4UkZIMzVrNHNxMm9kSXZZdERMUjh5VDJvQUIwWjFzdFk?oc=5",
-   "datum": "2026-12-20T18:37:50+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "USA trapper opp granskingen av AI-brikker knyttet til Kina.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZjBfeW9heGtaOTJ2VWlWY0FpbkNuWGdHcy1DWHVJS0wzY214NVJWdUFzellsTDdTZTdvdzJxamtWazVhMHB1QTZpajhpQzhCeXBNZl9haTNpWjFub2NaaDdWQVdZbFVHUzNZV3VNb0dDU09zUTRvU3lUWU1sa1Fmb0FNUTBkOWw5NUE?oc=5",
-   "datum": "2026-12-20T18:21:03+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Kina sakker akterut – håper KI-boblen sprekker",
-   "quelle": "Dagens Næringsliv | DN",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX19MSWxkQ3NINDVKaThrY2tTUGRYZzNjTG5kX1BpczNoS3JKNDRzSy1YanpZQ3pEVWs3SnZpY0pCR0lJcmJzU0FEVW5CU0RBZmhoNHR5WU1ld0Naal84MElJZC1Qcm9xa2lsLWNNTFNzNXVpaHljZnJMdG5XTlYxNzgxUDdUMXY1S2NPSTlpTFNtNmVuU1k3UThpdEM0azRFV1djdER0ZlljWWVNekRSSUV3?oc=5",
-   "datum": "2026-12-20T18:06:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Kina vil tildele unike identifikasjonskoder til hver robot fra og med 2027.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjZSd3NhTlBUUHRRM0ZGZ1NhQUE5R2FyMDk3NG1xaUZxQjJoUjNHb1JWdzJWTHhqZmlLdTlSMnRhbTZHcTVMSTVNd2FvQlhKUXZfeEVPMWhUWFNjcnZPdk9QU1plZWp3dFlGZXlEWmo4U0tCSUZPMndmejVRRzRpQkgzUTdBVVFmdmFpckRqbw?oc=5",
-   "datum": "2026-12-20T17:37:31+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Tesla vil utvide Berlin-fabrikken for Cybercab-produksjon",
-   "quelle": "Világgazdaság",
-   "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/tesla-nemetorszag-berlin-bovites-cybercab",
-   "datum": "2026-12-20T17:34:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla planlegger å utvide fabrikken i Berlin med en investering på rundt tre milliarder euro. Fabrikkdirektør André Thierig sier at selskapet trenger flere tusen nye ansatte. Selskapet sier at anlegget skal kunne produsere én million Cybercab-taxier i året. Selskapet har søkt om andre fase av utvidelsen i Brandenburg. Målet er å starte produksjonen i 2029."
-  },
-  {
-   "titel": "Tesla søker om privat ladestasjon med 48 plasser for robotaxier i Tampa",
-   "quelle": "TESLARATI",
-   "link": "https://www.teslarati.com/tesla-robotaxi-hub-tampa-permit/",
-   "datum": "2026-12-20T16:00:00+00:00",
-   "thema": "Selvkjørende",
-   "text": "Tesla planlegger en privat ladestasjon med 48 plasser for robotaxier i Tampa i Florida, ifølge en tillatelsessøknad til byen. Tesla er oppført som søker. Søknaden ble levert 30. november og er fortsatt under behandling. Prosjektet beskrives som privat, uten offentlig tilgang. Anlegget omfatter 48 V4-ladepunkter og seks V4-skap, og planen gir netto to færre parkeringsplasser."
-  },
-  {
-   "titel": "Militære humanoide roboter: Rheinmetall går inn i et kappløp som kan snu opp ned på makthierarkiet",
-   "quelle": "Meta-Defense",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcTFOUWJpeF9pSmczU1ZPUnp1Z3RueFFhdUVoUlgzd2kyYWVhWGRvdVlLYk5xdzF2VlU4UkdVZkEyNXhxM09ZajU4UHNxa0l0cWVlaW8wdEFSTlcwdTUwZzBVR1JRdm9GWEpJbmhFRFdubFY1SVQ5VWdhN0pObFBWUDctc3E1R0RqdkNSYzREMA?oc=5",
-   "datum": "2026-12-20T14:02:08+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Roboter i Kina vil bli tildelt digitale identiteter.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNEUwc3BRY3BZY2Q5ZGRKUVJ5cUVFS0JxZmI3NXdfdUZkZDZQTXphNVMtVlZwMzUyX2tKTWhWbl9nZmRNanZVNUkxR1ZMbnRhX3dlT3poLTN5Yk5ua1hGSVh6VGFONC0wckdJbjBXV2IydXlnM1BLU01hdzV6SUlIdU9qR1pIdEU?oc=5",
-   "datum": "2026-12-20T12:28:45+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "Stoppet ikke datasenter, vil ha mer fakta",
-   "quelle": "altaposten.no",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTBELThjSE84NjhPQnNZbk5IMnJiTFZmQ0l3aEN1LWhpcGVBNjVHQ1FaUDZIZTBRX1k1YlFyZ194R0hocnZvVlFhZk04YlhJVWtBbzdHQ0ZfcXNTcUVYUFZIcUNTQ1pfek42Y3lXUFBVUVA4R1p4MUlZMTBLN3hRamN5aDFIb2NKWUEw?oc=5",
-   "datum": "2026-12-20T12:10:41+00:00",
-   "thema": "Datasentre"
   }
  ]
 }
